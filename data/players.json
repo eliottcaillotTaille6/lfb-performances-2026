@@ -239,7 +239,7 @@
   "active": true,
   "club": "Villeneuve d'Ascq",
   "number": "14",
-  "photo": "http://img.wh.sportingpulseinternational.com/7a81446e59dd3de4f66f39d73c57444cT1.jpg"
+  "photo": "https://images.statsengine.playbyplay.api.geniussports.com/67a3ce21bc4dd4806b56867a1c845795T1.jpg"
  },
  {
   "id": "camille-droguet",
@@ -620,6 +620,16 @@
   "photo": "https://images.statsengine.playbyplay.api.geniussports.com/6f64e379600d8eb76e2103d85f60432cT1.jpg"
  },
  {
+  "id": "jayssie-alicia-de-pina-monteiro",
+  "name": "Jayssie Alicia De Pina Monteiro",
+  "clubs": [
+   "Bourges"
+  ],
+  "active": true,
+  "club": "Bourges",
+  "number": "38"
+ },
+ {
   "id": "jessica-blanche-mavambou",
   "name": "Jessica Blanche Mavambou",
   "clubs": [
@@ -693,7 +703,7 @@
   ],
   "active": true,
   "club": "Lyon",
-  "number": "19",
+  "number": "1",
   "photo": "https://images.statsengine.playbyplay.api.geniussports.com/a1ea5cd8508f6301c703d228128cfdb4T1.jpg"
  },
  {
@@ -1002,7 +1012,7 @@
   "active": true,
   "club": "Villeneuve d'Ascq",
   "number": "20",
-  "photo": "https://images.statsengine.playbyplay.api.geniussports.com/1df78dabdb2616149413a586eb608166T1.jpg",
+  "photo": "https://images.statsengine.playbyplay.api.geniussports.com/b87f02f69c082261f0ba835da26a4e4dT1.jpg",
   "position": "1"
  },
  {
@@ -1205,6 +1215,18 @@
   "photo": "https://images.statsengine.playbyplay.api.geniussports.com/43ad25a4598d4bbe2939cc4b2bc17655T1.jpg"
  },
  {
+  "id": "mikayla-cowling",
+  "name": "Mikayla Cowling",
+  "clubs": [
+   "Lyon"
+  ],
+  "active": true,
+  "club": "Lyon",
+  "number": "3",
+  "photo": "http://img.wh.sportingpulseinternational.com/eac25c28163e6550f0afd597e4d43fa9T1.jpg",
+  "position": "3-4"
+ },
+ {
   "id": "molly-kaiser",
   "name": "Molly Kaiser",
   "clubs": [
@@ -1312,7 +1334,8 @@
   ],
   "active": true,
   "club": "Villeneuve d'Ascq",
-  "number": "15"
+  "number": "15",
+  "photo": "https://images.statsengine.playbyplay.api.geniussports.com/beb090e0980e69d1016a8c598f0928f0T1.jpg"
  },
  {
   "id": "nina-guilbaud",
