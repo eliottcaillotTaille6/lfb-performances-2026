@@ -57,7 +57,7 @@ export function isFullGameOf(v, game) {
 export async function findFullGame(game) {
   const query = `[REPLAY] ${game.home.name} ${game.away.name} La Boulangère Wonderligue 2026-2027`;
   const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
-    ttl: 1800,
+    ttl: 300,
     headers: { 'User-Agent': 'Mozilla/5.0', 'Accept-Language': 'en-US,en;q=0.8', Cookie: 'CONSENT=YES+1; SOCS=CAI' },
   });
   const hit = results(html).find((v) => isFullGameOf(v, game));
