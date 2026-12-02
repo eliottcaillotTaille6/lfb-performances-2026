@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T22:52:31.552Z",
+ "updated": "2026-12-02T09:32:02.620Z",
  "season": "2026-27",
  "games": [
   {
@@ -32892,7 +32892,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=EqX_mcVtsDw",
     "kind": "full",
-    "source": "recherche YouTube"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875497/",
@@ -33439,7 +33439,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=Lo_9Wr1hzRw",
     "kind": "full",
-    "source": "recherche YouTube"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875499/",
@@ -34046,7 +34046,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=RM5sZnzeRmA",
     "kind": "full",
-    "source": "recherche YouTube"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875506/",
@@ -35253,7 +35253,11 @@
     "code": "VIL",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=ptxcHw2r2eA",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875512/",
     "lfb": null
@@ -35305,7 +35309,11 @@
     "code": "LYO",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=g_5SA-7-ipo",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875516/",
     "lfb": null
@@ -35331,7 +35339,11 @@
     "code": "CHM",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=WZJcCFHulUk",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875510/",
     "lfb": null

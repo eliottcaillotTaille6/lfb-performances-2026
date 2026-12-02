@@ -1,5 +1,5 @@
 # Matchs joués non publiés
 
-Mis à jour le 2026-11-29.
+Mis à jour le 2026-12-02.
 
 Aucun : tous les matchs joués sont conformes au score officiel.
