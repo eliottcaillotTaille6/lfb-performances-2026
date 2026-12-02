@@ -7,6 +7,9 @@
 // - la journée du titre est celle du match (J06, Round 6, Matchday 6, Day 6, Week 6) ;
 // - l'équipe à domicile est citée en premier et les deux noms correspondent.
 import { fetchText } from './http.mjs';
+import * as ytapi from './ytapi.mjs';
+
+const LFB_TV = 'UCslzkpqplKSZJkKz0m-i8gQ';   // @BasketLFBTV (API YouTube)
 
 const plain = (s) => (s ?? '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
 const GENERIC = new Set(['basket', 'basketball', 'club', 'bc', 'de', 'la', 'le', 'les']);
@@ -55,6 +58,12 @@ export function isFullGameOf(v, game) {
 }
 
 export async function findFullGame(game) {
+  if (ytapi.hasApi()) {
+    // API : vidéos de LFB TV des 3 dernières semaines, lues une fois par mise à jour
+    const since = `${new Date(Date.now() - 21 * 86400000).toISOString().slice(0, 10)}T00:00:00Z`;
+    const hit = (await ytapi.channelVideos(LFB_TV, since)).find((v) => isFullGameOf({ ...v, channel: 'LFB TV' }, game));
+    return hit ? `https://www.youtube.com/watch?v=${hit.id}` : null;
+  }
   const query = `[REPLAY] ${game.home.name} ${game.away.name} La Boulangère Wonderligue 2026-2027`;
   const html = await fetchText(`https://www.youtube.com/results?search_query=${encodeURIComponent(query)}`, {
     ttl: 300,
