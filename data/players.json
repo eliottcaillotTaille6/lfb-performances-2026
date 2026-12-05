@@ -219,6 +219,16 @@
   "photo": "https://images.statsengine.playbyplay.api.geniussports.com/de0d04a9e64506fc5724566e9055356eT1.jpg"
  },
  {
+  "id": "binta-doucoure",
+  "name": "Binta Doucoure",
+  "clubs": [
+   "Bourges"
+  ],
+  "active": true,
+  "club": "Bourges",
+  "number": "78"
+ },
+ {
   "id": "binta-drame",
   "name": "Binta Drame",
   "clubs": [
