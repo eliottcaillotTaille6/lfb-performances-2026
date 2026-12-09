@@ -73,7 +73,7 @@
   ],
   "active": true,
   "club": "Toulouse",
-  "number": "9"
+  "number": "10"
  },
  {
   "id": "ana-maria-filip",
@@ -326,7 +326,7 @@
   ],
   "active": true,
   "club": "Toulouse",
-  "number": "9"
+  "number": "4"
  },
  {
   "id": "claire-dalstra",
@@ -587,6 +587,16 @@
   "position": "2"
  },
  {
+  "id": "jade-bienvenu",
+  "name": "Jade Bienvenu",
+  "clubs": [
+   "Toulouse"
+  ],
+  "active": true,
+  "club": "Toulouse",
+  "number": "11"
+ },
+ {
   "id": "janice-albert",
   "name": "Janice Albert",
   "clubs": [
@@ -771,7 +781,7 @@
   ],
   "active": true,
   "club": "Lattes Montpellier",
-  "number": "11"
+  "number": "24"
  },
  {
   "id": "laura-evrard",
@@ -967,7 +977,7 @@
   ],
   "active": true,
   "club": "Lattes Montpellier",
-  "number": "5"
+  "number": "22"
  },
  {
   "id": "maeva-djaldi-tabdi",
