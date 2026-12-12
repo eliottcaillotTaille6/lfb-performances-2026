@@ -17,6 +17,7 @@ import { fetchText } from './http.mjs';
 const SITE = 'https://basketlfb.com';
 const FILE = 'data/records.json';
 const SEASON = 2026;   // 2026-27 sur basketlfb.com
+const FICHES = JSON.parse(fs.readFileSync('config/site.json', 'utf8')).lfb_fiches ?? {};   // noms différents
 const HEADERS = { 'User-Agent': 'Mozilla/5.0 (LFB-Performances-Tracker)' };
 
 const text = (s) => s.replace(/<[^>]+>/g, ' ').replace(/&#039;|&apos;/g, "'").replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
@@ -69,14 +70,15 @@ export async function addRecords(games, wanted) {
     const lastPlayed = mine.at(-1)?.date;
     const rec = store.players[pid] ?? {};
     try {
+      if (FICHES[pid] && rec.fiche !== FICHES[pid]) { rec.fiche = FICHES[pid]; rec.lfb_id = FICHES[pid].split('-')[0]; delete rec.past; }
       if (!rec.lfb_id) {
         for (const g of [...mine].reverse()) { rec.lfb_id = await lfbId(g, pid); if (rec.lfb_id) break; }
         if (!rec.lfb_id) { errors.push(`Records : fiche basketlfb.com de ${pid} introuvable`); continue; }
       }
-      const url = (y) => `${SITE}/laboulangerewonderligue/saison-reguliere/joueur/match-par-match/${rec.lfb_id}-${pid}/${y}`;
+      const url = (y) => `${SITE}/laboulangerewonderligue/saison-reguliere/joueur/match-par-match/${rec.fiche ?? `${rec.lfb_id}-${pid}`}/${y}`;
       if (!rec.past) {
         const page = await fetchText(url(SEASON), { ttl: 0, headers: HEADERS });
-        const years = [...new Set([...page.matchAll(new RegExp(`/match-par-match/${rec.lfb_id}-${pid}/(\\d{4})"`, 'g'))].map((m) => Number(m[1])))]
+        const years = [...new Set([...page.matchAll(new RegExp(`/match-par-match/${rec.fiche ?? `${rec.lfb_id}-${pid}`}/(\\d{4})"`, 'g'))].map((m) => Number(m[1])))]
           .filter((y) => y < SEASON).sort();
         const all = [];
         for (const y of years) all.push(...parseRows(await fetchText(url(y), { ttl: 0, headers: HEADERS })).map((r) => ({ ...r, season: y })));

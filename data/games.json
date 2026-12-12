@@ -7341,6 +7341,18 @@
       "to": 1,
       "pf": 2,
       "pm": -12
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 11,
+       "opp": "@ La Tronche Meylan",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2025
      }
     },
     "louise-bussiere": {
@@ -7521,6 +7533,23 @@
       "to": 3,
       "pf": 2,
       "pm": 13
+     },
+     "record": {
+      "lfb": "equal",
+      "career": "equal",
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 19,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "since": 2019
      }
     },
     "alberte-rimdal": {
@@ -7786,6 +7815,23 @@
       "to": 0,
       "pf": 3,
       "pm": -10
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 17,
+       "opp": "@ Saint-Amand",
+       "league": "LBWL PD",
+       "season": "2022-23"
+      },
+      "prev_career": {
+       "pts": 30,
+       "opp": "@ Joventut Badalona",
+       "league": "SPA-1 (W)",
+       "season": "2024-25"
+      },
+      "since": 2013
      }
     },
     "laura-evrard": {
@@ -9815,6 +9861,23 @@
       "to": 4,
       "pf": 4,
       "pm": 13
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "vs Toulouse",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "vs Movistar Estudiantes",
+       "league": "EU-2 (W)",
+       "season": "2025-26"
+      },
+      "since": 2022
      }
     },
     "caroline-heriaud": {
@@ -17588,6 +17651,18 @@
       "to": 0,
       "pf": 2,
       "pm": -29
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 15,
+       "opp": "vs Charnay",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2025
      }
     }
    },
@@ -18140,6 +18215,23 @@
       "to": 5,
       "pf": 2,
       "pm": 12
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 13,
+       "opp": "vs Landerneau",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "vs Movistar Estudiantes",
+       "league": "EU-2 (W)",
+       "season": "2025-26"
+      },
+      "since": 2022
      }
     },
     "bria-hartley": {
@@ -19911,6 +20003,23 @@
       "to": 1,
       "pf": 4,
       "pm": -14
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 19,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "since": 2019
      }
     },
     "alberte-rimdal": {
@@ -20031,6 +20140,18 @@
       "to": 2,
       "pf": 2,
       "pm": 4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 13,
+       "opp": "vs Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     }
    },
@@ -24602,6 +24723,23 @@
       "to": 1,
       "pf": 1,
       "pm": -5
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "@ Lyon",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "vs Movistar Estudiantes",
+       "league": "EU-2 (W)",
+       "season": "2025-26"
+      },
+      "since": 2022
      }
     },
     "ndjakalenga-mireille-mwenentamda-evans": {
@@ -24632,6 +24770,18 @@
       "to": 0,
       "pf": 1,
       "pm": 4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 10,
+       "opp": "vs Chartres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "celia-cardenal": {
@@ -24722,6 +24872,23 @@
       "to": 2,
       "pf": 2,
       "pm": -7
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 18,
+       "opp": "vs Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 30,
+       "opp": "@ Joventut Badalona",
+       "league": "SPA-1 (W)",
+       "season": "2024-25"
+      },
+      "since": 2013
      }
     },
     "laura-evrard": {
@@ -30794,6 +30961,18 @@
       "to": 4,
       "pf": 1,
       "pm": 4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 15,
+       "opp": "vs Charnay",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2025
      }
     },
     "jasmine-bailey": {
@@ -33618,6 +33797,23 @@
       "to": 1,
       "pf": 1,
       "pm": -3
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 18,
+       "opp": "vs Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 30,
+       "opp": "@ Joventut Badalona",
+       "league": "SPA-1 (W)",
+       "season": "2024-25"
+      },
+      "since": 2013
      }
     },
     "laura-evrard": {
@@ -35839,6 +36035,18 @@
       "to": 5,
       "pf": 2,
       "pm": 5
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 18,
+       "opp": "vs Basket Landes",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2025
      }
     },
     "jasmine-bailey": {
@@ -37526,6 +37734,18 @@
       "to": 4,
       "pf": 2,
       "pm": 18
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 18,
+       "opp": "vs Basket Landes",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2025
      }
     },
     "laetitia-guapo": {
@@ -41497,6 +41717,18 @@
       "to": 4,
       "pf": 1,
       "pm": -4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     }
    },
@@ -42729,6 +42961,23 @@
       "to": 1,
       "pf": 1,
       "pm": 24
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 17,
+       "opp": "vs Toulouse",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 26,
+       "opp": "vs Elitzur Holon",
+       "league": "EU-2 (W)",
+       "season": "2022-23"
+      },
+      "since": 2018
      }
     },
     "stephanie-emma-kostowicz": {
@@ -42789,6 +43038,18 @@
       "to": 0,
       "pf": 0,
       "pm": 20
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 11,
+       "opp": "vs Angers",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     }
    },

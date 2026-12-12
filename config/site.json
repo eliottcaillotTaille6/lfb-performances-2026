@@ -16,5 +16,19 @@
   },
   "no_video": {
     "2875477": "Landerneau – Chartres (J8) : diffusion en panne, pas de vidéo"
+  },
+  "lfb_fiches": {
+    "_doc": "joueuse (nom de la feuille FIBA LiveStats) → fiche basketlfb.com, quand les noms diffèrent. Vérifié : même match, mêmes points.",
+    "maria-steen-jespersen": "242007-maria-jespersen",
+    "stephanie-emma-kostowicz": "256155-steph-kostowicz",
+    "sydney-tamara-nicole-wallace": "243714-sydney-wallace",
+    "shakayla-nicole-thomas": "232205-shakayla-thomas",
+    "n-deye-maye-toure": "181134-maye-toure",
+    "molly-kaiser": "297331-molly-gmasnoh-kaiser",
+    "oumou-sallymata-diarisso": "192124-oumou-diarisso",
+    "marta-hermida-herraez": "242147-marta-hermida",
+    "murjanatu-musa": "284536-murjanatu-liman-musa",
+    "javyn-danae-nicholson": "300098-javyn-nicholson",
+    "ndjakalenga-mireille-mwenentamda-evans": "311824-ndjakalenga-mwenentanda"
   }
 }
