@@ -326,7 +326,7 @@
   ],
   "active": true,
   "club": "Toulouse",
-  "number": "4"
+  "number": "9"
  },
  {
   "id": "claire-dalstra",
@@ -895,6 +895,16 @@
   "number": "5"
  },
  {
+  "id": "liya-tetka",
+  "name": "Liya Tetka",
+  "clubs": [
+   "Charnay"
+  ],
+  "active": true,
+  "club": "Charnay",
+  "number": "12"
+ },
+ {
   "id": "lola-dely",
   "name": "Lola Dely",
   "clubs": [
@@ -1445,6 +1455,16 @@
   "number": "47",
   "photo": "https://images.statsengine.playbyplay.api.geniussports.com/7d0debf155c0f20028b908c01119c8c0T1.jpg",
   "position": "1"
+ },
+ {
+  "id": "roxane-cauvin",
+  "name": "Roxane Cauvin",
+  "clubs": [
+   "Villeneuve d'Ascq"
+  ],
+  "active": true,
+  "club": "Villeneuve d'Ascq",
+  "number": "8"
  },
  {
   "id": "samantha-breen",
