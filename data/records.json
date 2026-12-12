@@ -1,0 +1,4780 @@
+{
+ "players": {
+  "anna-ngo-ndjock": {
+   "lfb_id": "71688",
+   "past": {
+    "seasons": [
+     2016,
+     2017,
+     2019,
+     2020,
+     2021,
+     2022,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 32,
+     "opp": "@ Roche Vendée",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 32,
+     "opp": "@ Roche Vendée",
+     "league": "LBWL",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876504",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876510",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876516",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876522",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 22
+     },
+     {
+      "date": null,
+      "match_id": "876528",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 24
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876535",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876543",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876549",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876554",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 27
+     },
+     {
+      "date": null,
+      "match_id": "876561",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 45
+     },
+     {
+      "date": null,
+      "match_id": "876570",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876576",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883416",
+      "opp": "vs DSK Basketball Brandys",
+      "league": "EU-2 (W)",
+      "pts": 10
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883419",
+      "opp": "@ Besiktas BOA",
+      "league": "EU-2 (W)",
+      "pts": 15
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883422",
+      "opp": "@ DSK Basketball Brandys",
+      "league": "EU-2 (W)",
+      "pts": 13
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883418",
+      "opp": "@ Maccabi Bnot Ashdod",
+      "league": "EU-2 (W)",
+      "pts": 6
+     },
+     {
+      "date": "2026-11-26",
+      "match_id": "883424",
+      "opp": "vs Maccabi Bnot Ashdod",
+      "league": "EU-2 (W)",
+      "pts": 4
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883425",
+      "opp": "vs Besiktas BOA",
+      "league": "EU-2 (W)",
+      "pts": 19
+     }
+    ]
+   }
+  },
+  "stella-colas": {
+   "lfb_id": "243817",
+   "past": {
+    "seasons": [
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 14,
+     "opp": "vs Charnay",
+     "league": "LBWL",
+     "season": "2024-25"
+    },
+    "career": {
+     "pts": 25,
+     "opp": "vs Calais",
+     "league": "LF2",
+     "season": "2022-23"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876504",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876510",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876516",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876522",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876528",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876535",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876549",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 1
+     },
+     {
+      "date": null,
+      "match_id": "876554",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876561",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876570",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876576",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883416",
+      "opp": "vs DSK Basketball Brandys",
+      "league": "EU-2 (W)",
+      "pts": 14
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883419",
+      "opp": "@ Besiktas BOA",
+      "league": "EU-2 (W)",
+      "pts": 5
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883422",
+      "opp": "@ DSK Basketball Brandys",
+      "league": "EU-2 (W)",
+      "pts": 8
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883418",
+      "opp": "@ Maccabi Bnot Ashdod",
+      "league": "EU-2 (W)",
+      "pts": 0
+     },
+     {
+      "date": "2026-11-26",
+      "match_id": "883424",
+      "opp": "vs Maccabi Bnot Ashdod",
+      "league": "EU-2 (W)",
+      "pts": 4
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883425",
+      "opp": "vs Besiktas BOA",
+      "league": "EU-2 (W)",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "861384",
+      "opp": "@ U20 Turkey (W)",
+      "league": "U20 EUR",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "861398",
+      "opp": "vs U20 Slovenia (W)",
+      "league": "U20 EUR",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "861402",
+      "opp": "@ U20 Belgium (W)",
+      "league": "U20 EUR",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "862198",
+      "opp": "vs U20 Serbia (W)",
+      "league": "U20 EUR",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "862203",
+      "opp": "@ U20 Lithuania (W)",
+      "league": "U20 EUR",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "862243",
+      "opp": "@ U20 Spain (W)",
+      "league": "U20 EUR",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "862252",
+      "opp": "vs U20 Israel (W)",
+      "league": "U20 EUR",
+      "pts": 13
+     }
+    ]
+   }
+  },
+  "jessica-lindstrom": {
+   "lfb_id": "240576",
+   "past": {
+    "seasons": [
+     2020,
+     2021,
+     2022,
+     2023,
+     2025
+    ],
+    "lfb": {
+     "pts": 19,
+     "opp": "@ Villeneuve d'Ascq",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 20,
+     "opp": "vs Rutronik Stars Keltern",
+     "league": "EU-2 (W)",
+     "season": "2023-24"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876504",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876509",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876514",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876524",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876529",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876538",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876546",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876557",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876564",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "882437",
+      "opp": "@ Feytiat",
+      "league": "CdF-F",
+      "pts": 23
+     }
+    ]
+   }
+  },
+  "dominique-toussaint": {
+   "lfb_id": "284542",
+   "past": {
+    "seasons": [
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": null,
+    "career": {
+     "pts": 23,
+     "opp": "vs Joventut Badalona",
+     "league": "SPA-1 (W)",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876504",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876509",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876514",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876524",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 25
+     },
+     {
+      "date": null,
+      "match_id": "876529",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876538",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876546",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876557",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876564",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876570",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876575",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "882437",
+      "opp": "@ Feytiat",
+      "league": "CdF-F",
+      "pts": 24
+     }
+    ]
+   }
+  },
+  "maeva-djaldi-tabdi": {
+   "lfb_id": "71595",
+   "past": {
+    "seasons": [
+     2016,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 20,
+     "opp": "@ Roche Vendée",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 26,
+     "opp": "vs Kibirkstis Vilnius",
+     "league": "EU-1 WQR",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876500",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876506",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876524",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876530",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876536",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876542",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876548",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876554",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876559",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876566",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883359",
+      "opp": "@ ZVVZ USK Praha",
+      "league": "EU-1 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883368",
+      "opp": "vs Emlak Konut SK",
+      "league": "EU-1 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883372",
+      "opp": "@ AZS UMCS Lublin",
+      "league": "EU-1 (W)",
+      "pts": 13
+     },
+     {
+      "date": "2026-11-03",
+      "match_id": "883384",
+      "opp": "vs ZVVZ USK Praha",
+      "league": "EU-1 (W)",
+      "pts": 0
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883390",
+      "opp": "@ Emlak Konut SK",
+      "league": "EU-1 (W)",
+      "pts": 9
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883402",
+      "opp": "vs AZS UMCS Lublin",
+      "league": "EU-1 (W)",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "925155",
+      "opp": "vs Great Britain (W)",
+      "league": "EUR",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 8
+     }
+    ]
+   }
+  },
+  "ines-pitarch-granel": {
+   "lfb_id": "255487",
+   "past": {
+    "seasons": [
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 16,
+     "opp": "vs Charnay",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 19,
+     "opp": "vs Calais",
+     "league": "LF2",
+     "season": "2022-23"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876500",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876506",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876524",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876530",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876536",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876542",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876548",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876554",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876559",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876566",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 21
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883359",
+      "opp": "@ ZVVZ USK Praha",
+      "league": "EU-1 (W)",
+      "pts": 4
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883368",
+      "opp": "vs Emlak Konut SK",
+      "league": "EU-1 (W)",
+      "pts": 15
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883372",
+      "opp": "@ AZS UMCS Lublin",
+      "league": "EU-1 (W)",
+      "pts": 12
+     },
+     {
+      "date": "2026-11-03",
+      "match_id": "883384",
+      "opp": "vs ZVVZ USK Praha",
+      "league": "EU-1 (W)",
+      "pts": 10
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883390",
+      "opp": "@ Emlak Konut SK",
+      "league": "EU-1 (W)",
+      "pts": 2
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883402",
+      "opp": "vs AZS UMCS Lublin",
+      "league": "EU-1 (W)",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "861384",
+      "opp": "@ U20 Turkey (W)",
+      "league": "U20 EUR",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "861398",
+      "opp": "vs U20 Slovenia (W)",
+      "league": "U20 EUR",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "861402",
+      "opp": "@ U20 Belgium (W)",
+      "league": "U20 EUR",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "862203",
+      "opp": "@ U20 Lithuania (W)",
+      "league": "U20 EUR",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "862243",
+      "opp": "@ U20 Spain (W)",
+      "league": "U20 EUR",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "862252",
+      "opp": "vs U20 Israel (W)",
+      "league": "U20 EUR",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 8
+     }
+    ]
+   }
+  },
+  "marie-paule-dally": {
+   "lfb_id": "71587",
+   "past": {
+    "seasons": [
+     2016,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 25,
+     "opp": "@ Saint-Amand",
+     "league": "LBWL",
+     "season": "2022-23"
+    },
+    "career": {
+     "pts": 26,
+     "opp": "@ Feytiat",
+     "league": "CdF-F",
+     "season": "2022-23"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876500",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876506",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876524",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876530",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876536",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876542",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876548",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876554",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 23
+     },
+     {
+      "date": null,
+      "match_id": "876559",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876566",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883359",
+      "opp": "@ ZVVZ USK Praha",
+      "league": "EU-1 (W)",
+      "pts": 8
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883368",
+      "opp": "vs Emlak Konut SK",
+      "league": "EU-1 (W)",
+      "pts": 22
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883372",
+      "opp": "@ AZS UMCS Lublin",
+      "league": "EU-1 (W)",
+      "pts": 16
+     },
+     {
+      "date": "2026-11-03",
+      "match_id": "883384",
+      "opp": "vs ZVVZ USK Praha",
+      "league": "EU-1 (W)",
+      "pts": 15
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883390",
+      "opp": "@ Emlak Konut SK",
+      "league": "EU-1 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883402",
+      "opp": "vs AZS UMCS Lublin",
+      "league": "EU-1 (W)",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "925155",
+      "opp": "vs Great Britain (W)",
+      "league": "EUR",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "925157",
+      "opp": "@ Luxembourg (W)",
+      "league": "EUR",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 9
+     }
+    ]
+   }
+  },
+  "masseny-kaba": {
+   "lfb_id": "273342",
+   "past": {
+    "seasons": [
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 21,
+     "opp": "@ Roche Vendée",
+     "league": "LBWL",
+     "season": "2023-24"
+    },
+    "career": {
+     "pts": 22,
+     "opp": "vs Galatasaray",
+     "league": "EU-2 (W)",
+     "season": "2023-24"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876500",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876505",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876516",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876521",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876526",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876539",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876545",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876551",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876557",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876562",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876566",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883488",
+      "opp": "@ ENEA AZS Politechnika Poznan",
+      "league": "EU-2 (W)",
+      "pts": 3
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883489",
+      "opp": "vs BCF Elfic Fribourg",
+      "league": "EU-2 (W)",
+      "pts": 20
+     },
+     {
+      "date": "2026-10-29",
+      "match_id": "883492",
+      "opp": "vs BC Castelnuovo Scrivia",
+      "league": "EU-2 (W)",
+      "pts": 14
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883494",
+      "opp": "vs ENEA AZS Politechnika Poznan",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883495",
+      "opp": "@ BCF Elfic Fribourg",
+      "league": "EU-2 (W)",
+      "pts": 22
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883498",
+      "opp": "@ BC Castelnuovo Scrivia",
+      "league": "EU-2 (W)",
+      "pts": 22
+     }
+    ]
+   }
+  },
+  "susannah-rafiu": {
+   "lfb_id": "317103",
+   "past": {
+    "seasons": [],
+    "lfb": null,
+    "career": null
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876500",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876505",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876516",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876521",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876526",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876539",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876545",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876551",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876557",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876562",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876566",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883488",
+      "opp": "@ ENEA AZS Politechnika Poznan",
+      "league": "EU-2 (W)",
+      "pts": 0
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883489",
+      "opp": "vs BCF Elfic Fribourg",
+      "league": "EU-2 (W)",
+      "pts": 3
+     },
+     {
+      "date": "2026-10-29",
+      "match_id": "883492",
+      "opp": "vs BC Castelnuovo Scrivia",
+      "league": "EU-2 (W)",
+      "pts": 0
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883494",
+      "opp": "vs ENEA AZS Politechnika Poznan",
+      "league": "EU-2 (W)",
+      "pts": 22
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883495",
+      "opp": "@ BCF Elfic Fribourg",
+      "league": "EU-2 (W)",
+      "pts": 12
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883498",
+      "opp": "@ BC Castelnuovo Scrivia",
+      "league": "EU-2 (W)",
+      "pts": 6
+     }
+    ]
+   }
+  },
+  "binta-drame": {
+   "lfb_id": "192091",
+   "past": {
+    "seasons": [
+     2017,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 24,
+     "opp": "vs Bourges",
+     "league": "LBWL PO",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 30,
+     "opp": "@ Nice",
+     "league": "LF2",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876507",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876525",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 21
+     },
+     {
+      "date": null,
+      "match_id": "876543",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876548",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876553",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876560",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876567",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876573",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883403",
+      "opp": "vs HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 10
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883407",
+      "opp": "vs Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 10
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883409",
+      "opp": "@ HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-12-03",
+      "match_id": "883413",
+      "opp": "@ Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 20
+     }
+    ]
+   }
+  },
+  "claire-dalstra": {
+   "lfb_id": "250577",
+   "past": {
+    "seasons": [
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 13,
+     "opp": "@ Toulouse",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 14,
+     "opp": "@ Mondeville",
+     "league": "CdF-F",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876507",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 1
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876525",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876543",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876548",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876553",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "876560",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876567",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876573",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883403",
+      "opp": "vs HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 23
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883405",
+      "opp": "@ AEL Limassol WBC",
+      "league": "EU-2 (W)",
+      "pts": 9
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883407",
+      "opp": "vs Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 12
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883409",
+      "opp": "@ HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 3
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883411",
+      "opp": "vs AEL Limassol WBC",
+      "league": "EU-2 (W)",
+      "pts": 17
+     },
+     {
+      "date": "2026-12-03",
+      "match_id": "883413",
+      "opp": "@ Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "861384",
+      "opp": "@ U20 Turkey (W)",
+      "league": "U20 EUR",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "861398",
+      "opp": "vs U20 Slovenia (W)",
+      "league": "U20 EUR",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "861402",
+      "opp": "@ U20 Belgium (W)",
+      "league": "U20 EUR",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "862198",
+      "opp": "vs U20 Serbia (W)",
+      "league": "U20 EUR",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "862203",
+      "opp": "@ U20 Lithuania (W)",
+      "league": "U20 EUR",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "862243",
+      "opp": "@ U20 Spain (W)",
+      "league": "U20 EUR",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "862252",
+      "opp": "vs U20 Israel (W)",
+      "league": "U20 EUR",
+      "pts": 0
+     }
+    ]
+   }
+  },
+  "laura-ziegler": {
+   "lfb_id": "311799",
+   "past": {
+    "seasons": [],
+    "lfb": null,
+    "career": null
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": "2026-06-22",
+      "match_id": "855352",
+      "opp": "vs New York Liberty",
+      "league": "WNBA",
+      "pts": 4
+     },
+     {
+      "date": "2026-06-26",
+      "match_id": "855252",
+      "opp": "@ Toronto Tempo",
+      "league": "WNBA",
+      "pts": 0
+     },
+     {
+      "date": "2026-06-28",
+      "match_id": "855349",
+      "opp": "@ Indiana Fever",
+      "league": "WNBA",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "876507",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876525",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876543",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883403",
+      "opp": "vs HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883405",
+      "opp": "@ AEL Limassol WBC",
+      "league": "EU-2 (W)",
+      "pts": 8
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883407",
+      "opp": "vs Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883409",
+      "opp": "@ HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 14
+     }
+    ]
+   }
+  },
+  "mckenzie-forbes": {
+   "lfb_id": "316714",
+   "past": {
+    "seasons": [],
+    "lfb": null,
+    "career": null
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876507",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876525",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876543",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 23
+     },
+     {
+      "date": null,
+      "match_id": "876548",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876553",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876560",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876567",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876573",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883403",
+      "opp": "vs HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 6
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883405",
+      "opp": "@ AEL Limassol WBC",
+      "league": "EU-2 (W)",
+      "pts": 9
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883407",
+      "opp": "vs Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883409",
+      "opp": "@ HBA Helsinki",
+      "league": "EU-2 (W)",
+      "pts": 8
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883411",
+      "opp": "vs AEL Limassol WBC",
+      "league": "EU-2 (W)",
+      "pts": 20
+     },
+     {
+      "date": "2026-12-03",
+      "match_id": "883413",
+      "opp": "@ Zabiny Brno",
+      "league": "EU-2 (W)",
+      "pts": 17
+     }
+    ]
+   }
+  },
+  "garance-rabot": {
+   "lfb_id": "206804",
+   "past": {
+    "seasons": [
+     2020,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 22,
+     "opp": "vs Basket Landes",
+     "league": "LBWL",
+     "season": "2023-24"
+    },
+    "career": {
+     "pts": 24,
+     "opp": "vs Neptunas-Amberton",
+     "league": "EU-2 (W)",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876506",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876511",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876522",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876540",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876546",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876551",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876556",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876567",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": "2026-10-15",
+      "match_id": "883512",
+      "opp": "vs Ensino Lugo",
+      "league": "EU-2 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883518",
+      "opp": "@ Ensino Lugo",
+      "league": "EU-2 (W)",
+      "pts": 4
+     },
+     {
+      "date": "2026-11-26",
+      "match_id": "883520",
+      "opp": "vs Panserraikos",
+      "league": "EU-2 (W)",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "925155",
+      "opp": "vs Great Britain (W)",
+      "league": "EUR",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "925157",
+      "opp": "@ Luxembourg (W)",
+      "league": "EUR",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 6
+     }
+    ]
+   }
+  },
+  "sarah-cisse": {
+   "lfb_id": "243833",
+   "past": {
+    "seasons": [
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 20,
+     "opp": "@ Charnay",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 28,
+     "opp": "@ ZKK Ragusa",
+     "league": "EU-2 (W)",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 26
+     },
+     {
+      "date": null,
+      "match_id": "876506",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876511",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876522",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876527",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876532",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876540",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876546",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876551",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876556",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876567",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": "2026-10-15",
+      "match_id": "883512",
+      "opp": "vs Ensino Lugo",
+      "league": "EU-2 (W)",
+      "pts": 12
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883514",
+      "opp": "@ Panserraikos",
+      "league": "EU-2 (W)",
+      "pts": 27
+     },
+     {
+      "date": "2026-10-29",
+      "match_id": "883515",
+      "opp": "@ Enea Gorzow",
+      "league": "EU-2 (W)",
+      "pts": 19
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883518",
+      "opp": "@ Ensino Lugo",
+      "league": "EU-2 (W)",
+      "pts": 17
+     },
+     {
+      "date": "2026-11-26",
+      "match_id": "883520",
+      "opp": "vs Panserraikos",
+      "league": "EU-2 (W)",
+      "pts": 22
+     },
+     {
+      "date": "2026-12-03",
+      "match_id": "883521",
+      "opp": "vs Enea Gorzow",
+      "league": "EU-2 (W)",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "861384",
+      "opp": "@ U20 Turkey (W)",
+      "league": "U20 EUR",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "861398",
+      "opp": "vs U20 Slovenia (W)",
+      "league": "U20 EUR",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "861402",
+      "opp": "@ U20 Belgium (W)",
+      "league": "U20 EUR",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "862198",
+      "opp": "vs U20 Serbia (W)",
+      "league": "U20 EUR",
+      "pts": 33
+     },
+     {
+      "date": null,
+      "match_id": "862203",
+      "opp": "@ U20 Lithuania (W)",
+      "league": "U20 EUR",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "862243",
+      "opp": "@ U20 Spain (W)",
+      "league": "U20 EUR",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "862252",
+      "opp": "vs U20 Israel (W)",
+      "league": "U20 EUR",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "925155",
+      "opp": "vs Great Britain (W)",
+      "league": "EUR",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 2
+     }
+    ]
+   }
+  },
+  "stella-johnson": {
+   "lfb_id": "190776",
+   "past": {
+    "seasons": [
+     2020,
+     2021,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 34,
+     "opp": "vs Toulouse",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 34,
+     "opp": "vs Toulouse",
+     "league": "LBWL",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876501",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876506",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 22
+     },
+     {
+      "date": null,
+      "match_id": "876511",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876527",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876532",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 27
+     },
+     {
+      "date": null,
+      "match_id": "876540",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876546",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876551",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876556",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 1
+     },
+     {
+      "date": null,
+      "match_id": "876567",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": "2026-10-15",
+      "match_id": "883512",
+      "opp": "vs Ensino Lugo",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883514",
+      "opp": "@ Panserraikos",
+      "league": "EU-2 (W)",
+      "pts": 18
+     },
+     {
+      "date": "2026-10-29",
+      "match_id": "883515",
+      "opp": "@ Enea Gorzow",
+      "league": "EU-2 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883518",
+      "opp": "@ Ensino Lugo",
+      "league": "EU-2 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-11-26",
+      "match_id": "883520",
+      "opp": "vs Panserraikos",
+      "league": "EU-2 (W)",
+      "pts": 14
+     },
+     {
+      "date": "2026-12-03",
+      "match_id": "883521",
+      "opp": "vs Enea Gorzow",
+      "league": "EU-2 (W)",
+      "pts": 11
+     }
+    ]
+   }
+  },
+  "coline-franchelin": {
+   "lfb_id": "70023",
+   "past": {
+    "seasons": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 21,
+     "opp": "@ Bourges",
+     "league": "LBWL PO",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 21,
+     "opp": "@ Bourges",
+     "league": "LBWL PO",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876503",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 25
+     },
+     {
+      "date": null,
+      "match_id": "876509",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876515",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876521",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876527",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876533",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876536",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876541",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876549",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 24
+     },
+     {
+      "date": null,
+      "match_id": "876555",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876560",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876569",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876575",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "866378",
+      "opp": "vs KP Brno",
+      "league": "EU-1 WQR",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "866382",
+      "opp": "@ Umana Reyer Venezia",
+      "league": "EU-1 WQR",
+      "pts": 16
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883357",
+      "opp": "vs CS Rapid Bucuresti",
+      "league": "EU-1 (W)",
+      "pts": 12
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883367",
+      "opp": "@ Valencia",
+      "league": "EU-1 (W)",
+      "pts": 16
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883371",
+      "opp": "@ Fenerbahce Opet",
+      "league": "EU-1 (W)",
+      "pts": 6
+     },
+     {
+      "date": "2026-11-03",
+      "match_id": "883381",
+      "opp": "@ CS Rapid Bucuresti",
+      "league": "EU-1 (W)",
+      "pts": 13
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883389",
+      "opp": "vs Valencia",
+      "league": "EU-1 (W)",
+      "pts": 13
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883397",
+      "opp": "vs Fenerbahce Opet",
+      "league": "EU-1 (W)",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "925155",
+      "opp": "vs Great Britain (W)",
+      "league": "EUR",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 15
+     }
+    ]
+   }
+  },
+  "leck-olivia-yale": {
+   "lfb_id": "192101",
+   "past": {
+    "seasons": [
+     2019,
+     2020,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 6,
+     "opp": "vs Landerneau",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 29,
+     "opp": "vs Feytiat",
+     "league": "LF2",
+     "season": "2023-24"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876503",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876539",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876544",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876558",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876569",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "882436",
+      "opp": "@ Monaco",
+      "league": "CdF-F",
+      "pts": 3
+     }
+    ]
+   }
+  },
+  "ainhoa-risacher": {
+   "lfb_id": "244041",
+   "past": {
+    "seasons": [
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 16,
+     "opp": "vs Angers",
+     "league": "LBWL",
+     "season": "2024-25"
+    },
+    "career": {
+     "pts": 20,
+     "opp": "@ U17 USA (W)",
+     "league": "U17 WC",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876503",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876539",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876544",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 21
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876558",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876569",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "882436",
+      "opp": "@ Monaco",
+      "league": "CdF-F",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "861384",
+      "opp": "@ U20 Turkey (W)",
+      "league": "U20 EUR",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "861398",
+      "opp": "vs U20 Slovenia (W)",
+      "league": "U20 EUR",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "861402",
+      "opp": "@ U20 Belgium (W)",
+      "league": "U20 EUR",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "862198",
+      "opp": "vs U20 Serbia (W)",
+      "league": "U20 EUR",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "862203",
+      "opp": "@ U20 Lithuania (W)",
+      "league": "U20 EUR",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "862243",
+      "opp": "@ U20 Spain (W)",
+      "league": "U20 EUR",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "862252",
+      "opp": "vs U20 Israel (W)",
+      "league": "U20 EUR",
+      "pts": 10
+     }
+    ]
+   }
+  },
+  "samantha-peytour": {
+   "lfb_id": "287513",
+   "past": {
+    "seasons": [
+     2024,
+     2025
+    ],
+    "lfb": null,
+    "career": {
+     "pts": 27,
+     "opp": "vs Le Havre",
+     "league": "LF2",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876503",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876539",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876544",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876558",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876569",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "882436",
+      "opp": "@ Monaco",
+      "league": "CdF-F",
+      "pts": 6
+     }
+    ]
+   }
+  },
+  "bethy-mununga": {
+   "lfb_id": "256614",
+   "past": {
+    "seasons": [
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 7,
+     "opp": "@ Landerneau",
+     "league": "LBWL",
+     "season": "2023-24"
+    },
+    "career": {
+     "pts": 22,
+     "opp": "vs Basket Namur Capitale",
+     "league": "EU-2 (W)",
+     "season": "2022-23"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876503",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876513",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876518",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876539",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876544",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876558",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876563",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876569",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "882436",
+      "opp": "@ Monaco",
+      "league": "CdF-F",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "864882",
+      "opp": "vs Turkey (W)",
+      "league": "World Cup",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "864892",
+      "opp": "@ Puerto Rico (W)",
+      "league": "World Cup",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "864894",
+      "opp": "vs Australia (W)",
+      "league": "World Cup",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876493",
+      "opp": "vs Germany (W)",
+      "league": "World Cup",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "925098",
+      "opp": "vs Sweden (W)",
+      "league": "EUR",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "925100",
+      "opp": "@ Sweden (W)",
+      "league": "EUR",
+      "pts": 5
+     }
+    ]
+   }
+  },
+  "anaelle-dutat": {
+   "lfb_id": "203509",
+   "past": {
+    "seasons": [
+     2020,
+     2021,
+     2022
+    ],
+    "lfb": null,
+    "career": {
+     "pts": 15,
+     "opp": "@ U18 Israel (W)",
+     "league": "Euro U18",
+     "season": "2021-22"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876499",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876505",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876511",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876529",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876535",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876541",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876547",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876553",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876559",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876565",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "882433",
+      "opp": "@ Reims",
+      "league": "CdF-F",
+      "pts": 16
+     }
+    ]
+   }
+  },
+  "mariana-muadi-bulabula": {
+   "lfb_id": "287505",
+   "past": {
+    "seasons": [
+     2024,
+     2025
+    ],
+    "lfb": null,
+    "career": {
+     "pts": 25,
+     "opp": "@ Le Havre",
+     "league": "LF2",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876499",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876505",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876511",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876529",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876535",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876541",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876547",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876553",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876559",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876565",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "882433",
+      "opp": "@ Reims",
+      "league": "CdF-F",
+      "pts": 19
+     }
+    ]
+   }
+  },
+  "camille-droguet": {
+   "lfb_id": "174166",
+   "past": {
+    "seasons": [
+     2017,
+     2018,
+     2019,
+     2020,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 21,
+     "opp": "vs Charleville Mezieres",
+     "league": "LBWL",
+     "season": "2024-25"
+    },
+    "career": {
+     "pts": 21,
+     "opp": "vs Charleville Mezieres",
+     "league": "LBWL",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876499",
+      "opp": "@ Angers",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876510",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876515",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876520",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876525",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876530",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876538",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876544",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876550",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876556",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876562",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876565",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876576",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 22
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883360",
+      "opp": "@ Casademont Zaragoza",
+      "league": "EU-1 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-10-21",
+      "match_id": "883366",
+      "opp": "vs Kibirkstis Vilnius",
+      "league": "EU-1 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883374",
+      "opp": "@ Athinaikos Qualco",
+      "league": "EU-1 (W)",
+      "pts": 6
+     },
+     {
+      "date": "2026-11-03",
+      "match_id": "883383",
+      "opp": "vs Casademont Zaragoza",
+      "league": "EU-1 (W)",
+      "pts": 11
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883387",
+      "opp": "@ Kibirkstis Vilnius",
+      "league": "EU-1 (W)",
+      "pts": 4
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883400",
+      "opp": "vs Athinaikos Qualco",
+      "league": "EU-1 (W)",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "925155",
+      "opp": "vs Great Britain (W)",
+      "league": "EUR",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "925157",
+      "opp": "@ Luxembourg (W)",
+      "league": "EUR",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "925158",
+      "opp": "@ Ukraine (W)",
+      "league": "EUR",
+      "pts": 5
+     }
+    ]
+   }
+  },
+  "ashunae-durant": {
+   "lfb_id": "253026",
+   "past": {
+    "seasons": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": null,
+    "career": {
+     "pts": 28,
+     "opp": "@ Montbrison",
+     "league": "LF2",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876502",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876514",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876520",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876526",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876532",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876542",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876547",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876555",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876561",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876568",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "865523",
+      "opp": "@ Monaco",
+      "league": "CdF-F",
+      "pts": 11
+     }
+    ]
+   }
+  },
+  "merveille-lokoka": {
+   "lfb_id": "256082",
+   "past": {
+    "seasons": [
+     2022,
+     2023,
+     2024
+    ],
+    "lfb": {
+     "pts": 0,
+     "opp": "vs Saint-Amand",
+     "league": "LBWL",
+     "season": "2023-24"
+    },
+    "career": {
+     "pts": 11,
+     "opp": "vs U20 Germany (W)",
+     "league": "U20 EUR",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876502",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876514",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876520",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876526",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876532",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876542",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876547",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 1
+     },
+     {
+      "date": null,
+      "match_id": "876555",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876561",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876568",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "865523",
+      "opp": "@ Monaco",
+      "league": "CdF-F",
+      "pts": 6
+     }
+    ]
+   }
+  },
+  "assitan-kone": {
+   "lfb_id": "62996",
+   "past": {
+    "seasons": [
+     2013,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2025
+    ],
+    "lfb": {
+     "pts": 21,
+     "opp": "@ Lattes Montpellier",
+     "league": "LBWL",
+     "season": "2018-19"
+    },
+    "career": {
+     "pts": 21,
+     "opp": "@ Lattes Montpellier",
+     "league": "LBWL",
+     "season": "2018-19"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876502",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 23
+     },
+     {
+      "date": null,
+      "match_id": "876507",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 21
+     },
+     {
+      "date": null,
+      "match_id": "876528",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876533",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876540",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876545",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876550",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876564",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876568",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876573",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "865802",
+      "opp": "vs Levhartice Chomutov (W)",
+      "league": "EU-2 WQR",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "865806",
+      "opp": "@ Levhartice Chomutov (W)",
+      "league": "EU-2 WQR",
+      "pts": 6
+     },
+     {
+      "date": "2026-10-15",
+      "match_id": "883535",
+      "opp": "@ Basket Namur Capitale",
+      "league": "EU-2 (W)",
+      "pts": 15
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883538",
+      "opp": "vs MEINS Avenida",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883540",
+      "opp": "@ MBK Ruzomberok",
+      "league": "EU-2 (W)",
+      "pts": 9
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883541",
+      "opp": "vs Basket Namur Capitale",
+      "league": "EU-2 (W)",
+      "pts": 12
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883544",
+      "opp": "@ MEINS Avenida",
+      "league": "EU-2 (W)",
+      "pts": 3
+     }
+    ]
+   }
+  },
+  "coralie-chabrier": {
+   "lfb_id": "179136",
+   "past": {
+    "seasons": [
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 16,
+     "opp": "vs Villeneuve d'Ascq",
+     "league": "LBWL",
+     "season": "2021-22"
+    },
+    "career": {
+     "pts": 18,
+     "opp": "@ Lattes Montpellier",
+     "league": "CdF-F",
+     "season": "2020-21"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876502",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876507",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876528",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876533",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876540",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876545",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876550",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876558",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "876564",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876568",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "876573",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "865802",
+      "opp": "vs Levhartice Chomutov (W)",
+      "league": "EU-2 WQR",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "865806",
+      "opp": "@ Levhartice Chomutov (W)",
+      "league": "EU-2 WQR",
+      "pts": 4
+     },
+     {
+      "date": "2026-10-15",
+      "match_id": "883535",
+      "opp": "@ Basket Namur Capitale",
+      "league": "EU-2 (W)",
+      "pts": 4
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883538",
+      "opp": "vs MEINS Avenida",
+      "league": "EU-2 (W)",
+      "pts": 17
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883540",
+      "opp": "@ MBK Ruzomberok",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883541",
+      "opp": "vs Basket Namur Capitale",
+      "league": "EU-2 (W)",
+      "pts": 7
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883544",
+      "opp": "@ MEINS Avenida",
+      "league": "EU-2 (W)",
+      "pts": 10
+     },
+     {
+      "date": "2026-12-03",
+      "match_id": "883546",
+      "opp": "vs MBK Ruzomberok",
+      "league": "EU-2 (W)",
+      "pts": 10
+     }
+    ]
+   }
+  },
+  "harmoni-turner": {
+   "lfb_id": "298193",
+   "past": {
+    "seasons": [
+     2025
+    ],
+    "lfb": {
+     "pts": 32,
+     "opp": "vs Charnay",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 32,
+     "opp": "vs Charnay",
+     "league": "LBWL",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876505",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876516",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 29
+     },
+     {
+      "date": null,
+      "match_id": "876521",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876526",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 22
+     },
+     {
+      "date": null,
+      "match_id": "876531",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 27
+     },
+     {
+      "date": null,
+      "match_id": "876545",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 24
+     },
+     {
+      "date": null,
+      "match_id": "876551",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876557",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876562",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876566",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": "2026-10-14",
+      "match_id": "883488",
+      "opp": "@ ENEA AZS Politechnika Poznan",
+      "league": "EU-2 (W)",
+      "pts": 22
+     },
+     {
+      "date": "2026-10-22",
+      "match_id": "883489",
+      "opp": "vs BCF Elfic Fribourg",
+      "league": "EU-2 (W)",
+      "pts": 28
+     },
+     {
+      "date": "2026-10-29",
+      "match_id": "883492",
+      "opp": "vs BC Castelnuovo Scrivia",
+      "league": "EU-2 (W)",
+      "pts": 23
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883494",
+      "opp": "vs ENEA AZS Politechnika Poznan",
+      "league": "EU-2 (W)",
+      "pts": 22
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883495",
+      "opp": "@ BCF Elfic Fribourg",
+      "league": "EU-2 (W)",
+      "pts": 20
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883498",
+      "opp": "@ BC Castelnuovo Scrivia",
+      "league": "EU-2 (W)",
+      "pts": 22
+     }
+    ]
+   }
+  },
+  "dayshanette-harris": {
+   "lfb_id": "287225",
+   "past": {
+    "seasons": [
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 27,
+     "opp": "@ Chartres",
+     "league": "LBWL",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 27,
+     "opp": "@ Chartres",
+     "league": "LBWL",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876505",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876511",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876523",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876529",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876535",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "876541",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876547",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876553",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876559",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876565",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 21
+     },
+     {
+      "date": null,
+      "match_id": "882433",
+      "opp": "@ Reims",
+      "league": "CdF-F",
+      "pts": 8
+     }
+    ]
+   }
+  },
+  "elena-zemoura": {
+   "lfb_id": "244754",
+   "past": {
+    "seasons": [
+     2021,
+     2022,
+     2023,
+     2024,
+     2025
+    ],
+    "lfb": {
+     "pts": 8,
+     "opp": "@ Tarbes",
+     "league": "LBWL",
+     "season": "2023-24"
+    },
+    "career": {
+     "pts": 17,
+     "opp": "vs Toulouse",
+     "league": "LF2",
+     "season": "2024-25"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876508",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876514",
+      "opp": "vs Toulouse",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "876520",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876526",
+      "opp": "vs Landerneau",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "876532",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876537",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876542",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876547",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876555",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876561",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "876568",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876574",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 15
+     }
+    ]
+   }
+  },
+  "bria-hartley": {
+   "lfb_id": "179467",
+   "past": {
+    "seasons": [
+     2014,
+     2015,
+     2016,
+     2017,
+     2018,
+     2019,
+     2020,
+     2021,
+     2022,
+     2023,
+     2025
+    ],
+    "lfb": null,
+    "career": {
+     "pts": 30,
+     "opp": "vs Charleville Mezieres",
+     "league": "EU-1 (W)",
+     "season": "2018-19"
+    }
+   },
+   "current": {
+    "read": "2026-12-12",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876528",
+      "opp": "vs Chartres",
+      "league": "LBWL",
+      "pts": 1
+     },
+     {
+      "date": null,
+      "match_id": "876534",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
+      "match_id": "876535",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876543",
+      "opp": "@ Charnay",
+      "league": "LBWL",
+      "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876549",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "876554",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "876561",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876570",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876576",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": "2026-10-28",
+      "match_id": "883419",
+      "opp": "@ Besiktas BOA",
+      "league": "EU-2 (W)",
+      "pts": 15
+     },
+     {
+      "date": "2026-11-04",
+      "match_id": "883422",
+      "opp": "@ DSK Basketball Brandys",
+      "league": "EU-2 (W)",
+      "pts": 0
+     },
+     {
+      "date": "2026-11-25",
+      "match_id": "883418",
+      "opp": "@ Maccabi Bnot Ashdod",
+      "league": "EU-2 (W)",
+      "pts": 15
+     },
+     {
+      "date": "2026-11-26",
+      "match_id": "883424",
+      "opp": "vs Maccabi Bnot Ashdod",
+      "league": "EU-2 (W)",
+      "pts": 17
+     },
+     {
+      "date": "2026-12-02",
+      "match_id": "883425",
+      "opp": "vs Besiktas BOA",
+      "league": "EU-2 (W)",
+      "pts": 17
+     }
+    ]
+   }
+  }
+ }
+}

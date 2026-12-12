@@ -9,6 +9,7 @@
 import fs from 'node:fs';
 import { fetchText, fetchJSON } from './lib/http.mjs';
 import { findFullGame } from './lib/youtube.mjs';
+import { addRecords } from './lib/records.mjs';
 
 const CAL_URL = 'https://basketlfb.com/laboulangerewonderligue/saison-reguliere/calendrier';
 const SITE = 'https://basketlfb.com';
@@ -177,6 +178,10 @@ for (const c of calendar) {
 }
 
 games.sort((a, b) => a.tipoff_utc.localeCompare(b.tipoff_utc) || a.id.localeCompare(b.id));
+// records de points (encarts « Record LFB » / « Record en carrière » des cartes) : joueuses qui ont au moins une carte
+const isPerf = (st) => st && (st.pts >= (config.highlight?.points ?? 20) || ['pts', 'reb', 'ast', 'stl', 'blk'].filter((k) => st[k] >= 10).length >= 2);
+const withCard = new Set(games.flatMap((g) => Object.values(g.lines ?? {})).filter((l) => isPerf(l.stats)).map((l) => l.player_id));
+errors.push(...await addRecords(games, (l) => withCard.has(l.player_id)));
 fs.writeFileSync(OUT, JSON.stringify({ updated: new Date().toISOString(), season: '2026-27', games }, null, 1) + '\n');
 fs.writeFileSync('data/missing-games.md', `# Matchs joués non publiés\n\nMis à jour le ${new Date().toISOString().slice(0, 10)}.\n\n`
   + (missing.length ? missing.join('\n') : 'Aucun : tous les matchs joués sont conformes au score officiel.') + '\n');

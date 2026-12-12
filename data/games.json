@@ -148,6 +148,23 @@
       "to": 4,
       "pf": 3,
       "pm": 22
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 14,
+       "opp": "vs Charnay",
+       "league": "LBWL",
+       "season": "2024-25"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "vs Calais",
+       "league": "LF2",
+       "season": "2022-23"
+      },
+      "since": 2022
      }
     },
     "maelie-butez": {
@@ -1734,6 +1751,23 @@
       "to": 0,
       "pf": 0,
       "pm": 1
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 20,
+       "opp": "@ Charnay",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 33,
+       "opp": "vs U20 Serbia (W)",
+       "league": "U20 EUR",
+       "season": "2026-27"
+      },
+      "since": 2022
      }
     },
     "axelle-raggiri": {
@@ -1951,6 +1985,23 @@
       "to": 3,
       "pf": 1,
       "pm": 0
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 21,
+       "opp": "@ Bourges",
+       "league": "LBWL PO",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 21,
+       "opp": "@ Bourges",
+       "league": "LBWL PO",
+       "season": "2025-26"
+      },
+      "since": 2017
      }
     },
     "tiffany-clarke": {
@@ -2263,6 +2314,23 @@
       "to": 5,
       "pf": 3,
       "pm": 10
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "vs Angers",
+       "league": "LBWL",
+       "season": "2024-25"
+      },
+      "prev_career": {
+       "pts": 20,
+       "opp": "@ U17 USA (W)",
+       "league": "U17 WC",
+       "season": "2024-25"
+      },
+      "since": 2022
      }
     },
     "manon-greusard": {
@@ -2425,6 +2493,23 @@
       "to": 3,
       "pf": 2,
       "pm": 1
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 7,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2023-24"
+      },
+      "prev_career": {
+       "pts": 22,
+       "opp": "vs Basket Namur Capitale",
+       "league": "EU-2 (W)",
+       "season": "2022-23"
+      },
+      "since": 2022
      }
     }
    },
@@ -3309,6 +3394,23 @@
       "to": 2,
       "pf": 4,
       "pm": -2
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 0,
+       "opp": "vs Saint-Amand",
+       "league": "LBWL",
+       "season": "2023-24"
+      },
+      "prev_career": {
+       "pts": 11,
+       "opp": "vs U20 Germany (W)",
+       "league": "U20 EUR",
+       "season": "2024-25"
+      },
+      "since": 2022
      }
     },
     "elsie-nelhomme": {
@@ -3489,6 +3591,23 @@
       "to": 2,
       "pf": 3,
       "pm": 5
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 21,
+       "opp": "@ Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2018-19"
+      },
+      "prev_career": {
+       "pts": 21,
+       "opp": "@ Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2018-19"
+      },
+      "since": 2013
      }
     },
     "elise-marie": {
@@ -3964,6 +4083,18 @@
       "to": 1,
       "pf": 3,
       "pm": -4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 0,
+       "opp": "@ Bourges",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "lea-cortana": {
@@ -4174,6 +4305,23 @@
       "to": 2,
       "pf": 3,
       "pm": 4
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 6,
+       "opp": "vs Basket Landes",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 16,
+       "opp": "@ Reims",
+       "league": "CdF-F",
+       "season": "2026-27"
+      },
+      "since": 2020
      }
     },
     "dayshanette-harris": {
@@ -4234,6 +4382,23 @@
       "to": 2,
       "pf": 2,
       "pm": 8
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 8,
+       "opp": "vs Basket Landes",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "@ Le Havre",
+       "league": "LF2",
+       "season": "2025-26"
+      },
+      "since": 2024
      }
     },
     "lou-anne-laisney": {
@@ -5004,6 +5169,23 @@
       "to": 2,
       "pf": 2,
       "pm": 4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 6,
+       "opp": "vs Landerneau",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 29,
+       "opp": "vs Feytiat",
+       "league": "LF2",
+       "season": "2023-24"
+      },
+      "since": 2019
      }
     },
     "teyanna-yombo-gboto": {
@@ -5124,6 +5306,23 @@
       "to": 1,
       "pf": 0,
       "pm": 15
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 8,
+       "opp": "@ Charleville Mezieres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 27,
+       "opp": "vs Le Havre",
+       "league": "LF2",
+       "season": "2025-26"
+      },
+      "since": 2024
      }
     },
     "asianae-johnson": {
@@ -5304,6 +5503,23 @@
       "to": 1,
       "pf": 5,
       "pm": -18
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 8,
+       "opp": "@ Tarbes",
+       "league": "LBWL",
+       "season": "2023-24"
+      },
+      "prev_career": {
+       "pts": 17,
+       "opp": "vs Toulouse",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "tilise-boisseron": {
@@ -7365,6 +7581,18 @@
       "to": 3,
       "pf": 1,
       "pm": 19
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 17,
+       "opp": "vs Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "mckenzie-forbes": {
@@ -7395,6 +7623,18 @@
       "to": 1,
       "pf": 2,
       "pm": 14
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 3,
+       "opp": "vs Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "molly-kaiser": {
@@ -8315,6 +8555,18 @@
       "to": 2,
       "pf": 4,
       "pm": 7
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Chartres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "molly-kaiser": {
@@ -8507,6 +8759,23 @@
       "to": 2,
       "pf": 3,
       "pm": -20
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 13,
+       "opp": "vs La Tronche Meylan",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 27,
+       "opp": "vs Le Havre",
+       "league": "LF2",
+       "season": "2025-26"
+      },
+      "since": 2024
      }
     },
     "asianae-johnson": {
@@ -8868,6 +9137,23 @@
       "to": 4,
       "pf": 2,
       "pm": 9
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "vs Chartres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 28,
+       "opp": "@ Montbrison",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "merveille-lokoka": {
@@ -9799,6 +10085,18 @@
       "to": 2,
       "pf": 4,
       "pm": 23
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 3,
+       "opp": "vs Angers",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     }
    },
@@ -11019,6 +11317,18 @@
       "to": 2,
       "pf": 2,
       "pm": 21
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "vs Lyon",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "molly-kaiser": {
@@ -13994,6 +14304,23 @@
       "to": 2,
       "pf": 2,
       "pm": 6
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 11,
+       "opp": "vs La Tronche Meylan",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 29,
+       "opp": "vs Feytiat",
+       "league": "LF2",
+       "season": "2023-24"
+      },
+      "since": 2019
      }
     },
     "teyanna-yombo-gboto": {
@@ -14787,6 +15114,23 @@
       "to": 5,
       "pf": 3,
       "pm": -10
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 18,
+       "opp": "@ Villeneuve d'Ascq",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 24,
+       "opp": "@ Feytiat",
+       "league": "CdF-F",
+       "season": "2026-27"
+      },
+      "since": 2023
      }
     }
    },
@@ -16254,6 +16598,23 @@
       "to": 2,
       "pf": 0,
       "pm": -4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 5,
+       "opp": "vs Chartres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 11,
+       "opp": "vs U20 Germany (W)",
+       "league": "U20 EUR",
+       "season": "2024-25"
+      },
+      "since": 2022
      }
     },
     "elsie-nelhomme": {
@@ -17348,6 +17709,23 @@
       "to": 0,
       "pf": 4,
       "pm": -1
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 15,
+       "opp": "@ Angers",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 29,
+       "opp": "vs Feytiat",
+       "league": "LF2",
+       "season": "2023-24"
+      },
+      "since": 2019
      }
     },
     "teyanna-yombo-gboto": {
@@ -17792,6 +18170,23 @@
       "to": 3,
       "pf": 4,
       "pm": 16
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 1,
+       "opp": "vs Chartres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 30,
+       "opp": "vs Charleville Mezieres",
+       "league": "EU-1 (W)",
+       "season": "2018-19"
+      },
+      "since": 2014
      }
     },
     "ndjakalenga-mireille-mwenentamda-evans": {
@@ -18351,6 +18746,23 @@
       "to": 4,
       "pf": 3,
       "pm": 5
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "@ Landerneau",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "@ Le Havre",
+       "league": "LF2",
+       "season": "2025-26"
+      },
+      "since": 2024
      }
     },
     "trinity-baptiste": {
@@ -19343,6 +19755,18 @@
       "to": 0,
       "pf": 2,
       "pm": -1
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 6,
+       "opp": "@ Villeneuve d'Ascq",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "louise-bussiere": {
@@ -20004,6 +20428,23 @@
       "to": 2,
       "pf": 3,
       "pm": -7
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 11,
+       "opp": "@ Lyon",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 17,
+       "opp": "vs Toulouse",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "tilise-boisseron": {
@@ -21693,6 +22134,23 @@
       "to": 2,
       "pf": 2,
       "pm": 7
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 7,
+       "opp": "vs Landerneau",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 11,
+       "opp": "vs U20 Germany (W)",
+       "league": "U20 EUR",
+       "season": "2024-25"
+      },
+      "since": 2022
      }
     },
     "elsie-nelhomme": {
@@ -23430,6 +23888,23 @@
       "to": 0,
       "pf": 2,
       "pm": 10
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 13,
+       "opp": "vs La Tronche Meylan",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 27,
+       "opp": "vs Le Havre",
+       "league": "LF2",
+       "season": "2025-26"
+      },
+      "since": 2024
      }
     },
     "asianae-johnson": {
@@ -23730,6 +24205,18 @@
       "to": 0,
       "pf": 4,
       "pm": -14
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 8,
+       "opp": "vs Charnay",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "lea-cortana": {
@@ -24295,6 +24782,23 @@
       "to": 1,
       "pf": 4,
       "pm": -3
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 6,
+       "opp": "vs Basket Landes",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 16,
+       "opp": "@ Reims",
+       "league": "CdF-F",
+       "season": "2026-27"
+      },
+      "since": 2020
      }
     },
     "dayshanette-harris": {
@@ -25431,6 +25935,23 @@
       "to": 2,
       "pf": 4,
       "pm": 6
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 17,
+       "opp": "vs Toulouse",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "tilise-boisseron": {
@@ -25551,6 +26072,23 @@
       "to": 2,
       "pf": 0,
       "pm": 0
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "vs Chartres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 28,
+       "opp": "@ Montbrison",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "merveille-lokoka": {
@@ -25984,6 +26522,18 @@
       "to": 3,
       "pf": 2,
       "pm": 12
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "vs Lyon",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "molly-kaiser": {
@@ -26759,6 +27309,23 @@
       "to": 5,
       "pf": 3,
       "pm": 8
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "@ Charleville Mezieres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 20,
+       "opp": "@ U17 USA (W)",
+       "league": "U17 WC",
+       "season": "2024-25"
+      },
+      "since": 2022
      }
     },
     "sara-majstorovic": {
@@ -27200,6 +27767,18 @@
       "to": 0,
       "pf": 3,
       "pm": 10
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Lyon",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": null,
+      "since": 2026
      }
     },
     "taylor-valladay": {
@@ -27981,6 +28560,23 @@
       "to": 1,
       "pf": 2,
       "pm": -6
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 19,
+       "opp": "@ Villeneuve d'Ascq",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 23,
+       "opp": "@ Feytiat",
+       "league": "CdF-F",
+       "season": "2026-27"
+      },
+      "since": 2020
      }
     },
     "leane-tardy": {
@@ -28216,6 +28812,23 @@
       "to": 1,
       "pf": 2,
       "pm": -10
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 13,
+       "opp": "@ Toulouse",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 23,
+       "opp": "vs HBA Helsinki",
+       "league": "EU-2 (W)",
+       "season": "2026-27"
+      },
+      "since": 2023
      }
     },
     "camille-sevaux": {
@@ -31635,6 +32248,23 @@
       "to": 1,
       "pf": 2,
       "pm": 1
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Charleville Mezieres",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 22,
+       "opp": "vs Basket Namur Capitale",
+       "league": "EU-2 (W)",
+       "season": "2022-23"
+      },
+      "since": 2022
      }
     }
    },
@@ -33931,6 +34561,23 @@
       "to": 6,
       "pf": 4,
       "pm": 3
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 15,
+       "opp": "vs Toulouse",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "vs Calais",
+       "league": "LF2",
+       "season": "2022-23"
+      },
+      "since": 2022
      }
     },
     "naema-kouadio": {
@@ -35115,6 +35762,23 @@
       "to": 2,
       "pf": 2,
       "pm": 4
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "vs Villeneuve d'Ascq",
+       "league": "LBWL",
+       "season": "2021-22"
+      },
+      "prev_career": {
+       "pts": 18,
+       "opp": "@ Lattes Montpellier",
+       "league": "CdF-F",
+       "season": "2020-21"
+      },
+      "since": 2018
      }
     },
     "lafia-bagayoko": {
@@ -35957,6 +36621,23 @@
       "to": 2,
       "pf": 3,
       "pm": -12
+     },
+     "record": {
+      "lfb": "equal",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 17,
+       "opp": "vs Toulouse",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "tilise-boisseron": {
@@ -36317,6 +36998,23 @@
       "to": 4,
       "pf": 3,
       "pm": 20
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 32,
+       "opp": "@ Roche Vendée",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 32,
+       "opp": "@ Roche Vendée",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "since": 2016
      }
     },
     "manoe-cisse": {
@@ -40073,6 +40771,23 @@
       "to": 3,
       "pf": 2,
       "pm": 3
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Villeneuve d'Ascq",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 16,
+       "opp": "@ Reims",
+       "league": "CdF-F",
+       "season": "2026-27"
+      },
+      "since": 2020
      }
     },
     "shinesse-kourouma": {
@@ -42597,6 +43312,23 @@
       "to": 0,
       "pf": 2,
       "pm": 14
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "vs Charnay",
+       "league": "LBWL",
+       "season": "2025-26"
+      },
+      "prev_career": {
+       "pts": 19,
+       "opp": "vs Calais",
+       "league": "LF2",
+       "season": "2022-23"
+      },
+      "since": 2022
      }
     },
     "marie-paule-dally": {
@@ -42880,6 +43612,23 @@
       "to": 0,
       "pf": 4,
       "pm": 12
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "@ Bourges",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 25,
+       "opp": "vs Calais",
+       "league": "LF2",
+       "season": "2022-23"
+      },
+      "since": 2022
      }
     },
     "maelie-butez": {
@@ -43174,6 +43923,23 @@
       "to": 1,
       "pf": 4,
       "pm": -1
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 21,
+       "opp": "vs Charleville Mezieres",
+       "league": "LBWL",
+       "season": "2024-25"
+      },
+      "prev_career": {
+       "pts": 21,
+       "opp": "vs Charleville Mezieres",
+       "league": "LBWL",
+       "season": "2024-25"
+      },
+      "since": 2017
      }
     },
     "becky-massey": {
@@ -43829,6 +44595,23 @@
       "to": 0,
       "pf": 3,
       "pm": 18
+     },
+     "record": {
+      "lfb": "new",
+      "career": "new",
+      "prev_lfb": {
+       "pts": 17,
+       "opp": "@ Lyon",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 18,
+       "opp": "@ Lattes Montpellier",
+       "league": "CdF-F",
+       "season": "2020-21"
+      },
+      "since": 2018
      }
     },
     "jasmine-bailey": {
@@ -44010,6 +44793,23 @@
       "to": 3,
       "pf": 3,
       "pm": 11
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 12,
+       "opp": "@ Lattes Montpellier",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 17,
+       "opp": "vs Toulouse",
+       "league": "LF2",
+       "season": "2024-25"
+      },
+      "since": 2021
      }
     },
     "tilise-boisseron": {
@@ -44484,6 +45284,23 @@
       "to": 0,
       "pf": 4,
       "pm": -3
+     },
+     "record": {
+      "lfb": "new",
+      "career": null,
+      "prev_lfb": {
+       "pts": 16,
+       "opp": "vs Landerneau",
+       "league": "LBWL",
+       "season": "2026-27"
+      },
+      "prev_career": {
+       "pts": 27,
+       "opp": "vs Le Havre",
+       "league": "LF2",
+       "season": "2025-26"
+      },
+      "since": 2024
      }
     },
     "asianae-johnson": {

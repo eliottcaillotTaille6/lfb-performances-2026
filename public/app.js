@@ -30,6 +30,17 @@ const poste = (p) => POSTES[p] ?? p ?? '';
 const compName = () => 'La Boulangère Wonderligue';
 const teamName = (t) => t.name; // nom d'usage du club, tel que l'écrit le calendrier LFB
 const compBadge = (g) => (g.round ? `<span class="badge comp" title="Journée ${g.round}">J${g.round}</span>` : '');
+// Records de points (data/records.json, d'après les pages « match par match » de basketlfb.com)
+const recordBadges = (l) => {
+  const r = l.record;
+  if (!r) return '';
+  const was = (p) => (p ? `ancien record : ${p.pts} pts (${p.opp}, ${p.league}, ${p.season})` : '');
+  const one = (flag, prev, label, scope) => (flag
+    ? `<span class="badge record" title="${esc(`${flag === 'equal' ? 'Égale son' : 'Nouveau'} record de points ${scope} · ${was(prev)}`)}">${flag === 'equal' ? `Égale ${label.replace("Record", "record")}` : label}</span>`
+    : '');
+  return one(r.lfb, r.prev_lfb, 'Record LFB', 'en LFB')
+    + one(r.career, r.prev_career, 'Record carrière', `en carrière (matchs recensés par basketlfb.com depuis ${r.since}-${String(r.since + 1).slice(2)})`);
+};
 
 // Mode éditeur : activé une fois par appareil en ouvrant le site avec ?admin (désactivé avec ?admin=0).
 const params = new URLSearchParams(location.search);
@@ -229,7 +240,7 @@ function cardHTML(g, l) {
     </div>
     ${gameMeta(g, l)}
     ${statlineHTML(s)}
-    <div class="badges">${tags.map((t) => `<span class="badge accent">${esc(t)}</span>`).join('')}${l.starter ? '<span class="badge">Titulaire</span>' : '<span class="badge">Remplaçante</span>'}${compBadge(g)}</div>
+    <div class="badges">${tags.map((t) => `<span class="badge accent">${esc(t)}</span>`).join('')}${l.starter ? '<span class="badge">Titulaire</span>' : '<span class="badge">Remplaçante</span>'}${compBadge(g)}${recordBadges(l)}</div>
     ${linksHTML(g, l)}
   </article>`;
 }
