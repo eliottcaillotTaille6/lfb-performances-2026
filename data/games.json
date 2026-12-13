@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T16:40:31.148Z",
+ "updated": "2026-12-13T19:04:49.976Z",
  "season": "2026-27",
  "games": [
   {
@@ -600,7 +600,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875383",
@@ -1291,7 +1292,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875385",
@@ -1885,7 +1887,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875389",
@@ -2513,7 +2516,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875381",
@@ -3156,7 +3160,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875388",
@@ -3803,7 +3808,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875394",
@@ -4462,7 +4468,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875397",
@@ -5051,7 +5058,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875403",
@@ -5775,7 +5783,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875406",
@@ -6418,7 +6427,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875408",
@@ -7013,7 +7023,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875399",
@@ -7697,7 +7708,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875410",
@@ -8273,7 +8285,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875415",
@@ -8945,7 +8958,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875417",
@@ -9551,7 +9565,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875420",
@@ -10163,7 +10178,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875419",
@@ -10806,7 +10822,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875426",
@@ -11425,7 +11442,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875428",
@@ -12116,7 +12134,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875430",
@@ -12801,7 +12820,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875432",
@@ -13360,7 +13380,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875424",
@@ -13985,7 +14006,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875434",
@@ -14579,7 +14601,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875436",
@@ -15197,7 +15220,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875438",
@@ -15792,7 +15816,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875442",
@@ -16393,7 +16418,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875440",
@@ -17059,7 +17085,8 @@
      "stats": null
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875444",
@@ -17666,7 +17693,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875456",
@@ -18312,7 +18340,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875446",
@@ -18888,7 +18917,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875448",
@@ -19507,7 +19537,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875450",
@@ -20155,7 +20186,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875452",
@@ -20779,7 +20811,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875454",
@@ -21392,7 +21425,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875460",
@@ -21987,7 +22021,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875462",
@@ -22635,7 +22670,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875464",
@@ -23212,7 +23248,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875468",
@@ -23807,7 +23844,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875466",
@@ -24401,7 +24439,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875458",
@@ -25071,7 +25110,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875470",
@@ -25672,7 +25712,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875472",
@@ -26379,7 +26420,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875474",
@@ -27004,7 +27046,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875476",
@@ -27628,7 +27671,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875477",
@@ -28231,7 +28275,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875479",
@@ -28837,7 +28882,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875485",
@@ -29431,7 +29477,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875483",
@@ -30056,7 +30103,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875488",
@@ -30681,7 +30729,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875491",
@@ -31306,7 +31355,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875494",
@@ -31871,7 +31921,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875495",
@@ -32447,7 +32498,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875503",
@@ -33090,7 +33142,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875507",
@@ -33679,7 +33732,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875497",
@@ -34243,7 +34297,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875499",
@@ -34867,7 +34922,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875506",
@@ -35474,7 +35530,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875508",
@@ -36080,7 +36137,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875509",
@@ -36711,7 +36769,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875512",
@@ -37406,7 +37465,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875520",
@@ -38019,7 +38079,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875516",
@@ -38614,7 +38675,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875510",
@@ -39191,7 +39253,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875514",
@@ -39846,7 +39909,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875525",
@@ -40507,7 +40571,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875521",
@@ -41131,7 +41196,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875524",
@@ -41732,7 +41798,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875526",
@@ -42393,7 +42460,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875527",
@@ -43053,7 +43121,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875522",
@@ -43695,7 +43764,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875538",
@@ -44354,7 +44424,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875531",
@@ -44936,7 +45007,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875534",
@@ -45655,7 +45727,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875535",
@@ -46238,7 +46311,8 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875529",
@@ -46858,13 +46932,13 @@
     "logo": "https://www.proballers.com/media/team/2941.svg",
     "name": "Angers",
     "code": "ANG",
-    "score": null
+    "score": 82
    },
    "away": {
     "logo": "https://www.proballers.com/media/team/13330.svg",
     "name": "Landerneau",
     "code": "LDN",
-    "score": null
+    "score": 69
    },
    "youtube": {
     "url": "https://www.youtube.com/watch?v=gnG075p-XAA",
@@ -46873,11 +46947,577 @@
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875528/",
-    "lfb": null
+    "lfb": "https://basketlfb.com/laboulangerewonderligue/saison-reguliere/match/876571-angers-landerneau"
    },
-   "played": false,
-   "lines": {},
-   "validated": false
+   "played": true,
+   "lines": {
+    "celia-cardenal": {
+     "player_id": "celia-cardenal",
+     "name": "Célia Cardenal",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "5",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/f63099079e88ad13cc36966f06501f22T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 17.5,
+      "pts": 11,
+      "fgm": 4,
+      "fga": 6,
+      "tpm": 1,
+      "tpa": 1,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 3,
+      "pm": 12
+     }
+    },
+    "eve-de-christophie-mahoutou": {
+     "player_id": "eve-de-christophie-mahoutou",
+     "name": "Eve De Christophie Mahoutou",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "26",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/3b266c5363ca92362b154646214ad3faT1.jpg",
+     "position": "4-3",
+     "status": "played",
+     "stats": {
+      "min": 32.7,
+      "pts": 10,
+      "fgm": 4,
+      "fga": 7,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 2,
+      "fta": 4,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 3,
+      "stl": 1,
+      "blk": 1,
+      "to": 1,
+      "pf": 2,
+      "pm": 12
+     }
+    },
+    "marta-hermida-herraez": {
+     "player_id": "marta-hermida-herraez",
+     "name": "Marta Hermida Herraez",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "20",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/5b5b605d809753ac5a8a2137b314eef7T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 33,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 12,
+      "tpm": 3,
+      "tpa": 6,
+      "ftm": 1,
+      "fta": 1,
+      "oreb": 0,
+      "dreb": 5,
+      "reb": 5,
+      "ast": 8,
+      "stl": 4,
+      "blk": 0,
+      "to": 3,
+      "pf": 1,
+      "pm": 12
+     }
+    },
+    "laura-evrard": {
+     "player_id": "laura-evrard",
+     "name": "Laura Evrard",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "11",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/9f9336c5c1a60b3254847fbd81bc8cedT1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 20.3,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 5,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 0,
+      "reb": 1,
+      "ast": 5,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 1,
+      "pm": -8
+     }
+    },
+    "anaelle-dutat": {
+     "player_id": "anaelle-dutat",
+     "name": "Anaelle Dutat",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "15",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/bcdcfdf1b01f693e596f8dfe5af9c968T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 29.7,
+      "pts": 4,
+      "fgm": 2,
+      "fga": 6,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 3,
+      "dreb": 7,
+      "reb": 10,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 2,
+      "pf": 4,
+      "pm": 11
+     }
+    },
+    "shinesse-kourouma": {
+     "player_id": "shinesse-kourouma",
+     "name": "Shinesse Kourouma",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "37",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/3d7dc95e06651c70e6365f5db9d3d554T1.jpg",
+     "position": "",
+     "status": "dnp",
+     "stats": null
+    },
+    "carla-cherry": {
+     "player_id": "carla-cherry",
+     "name": "Carla Cherry",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "6",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/d2c0f54ed8f153650587dc22fcc7c8fdT1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 0.1,
+      "pts": 0,
+      "fgm": 0,
+      "fga": 0,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0,
+      "pm": 0
+     }
+    },
+    "dayshanette-harris": {
+     "player_id": "dayshanette-harris",
+     "name": "Dayshanette Harris",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "1",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/b23ca5f81e320fdd5693385867dc40e5T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 24.3,
+      "pts": 18,
+      "fgm": 7,
+      "fga": 15,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 3,
+      "pm": 15
+     }
+    },
+    "mariana-muadi-bulabula": {
+     "player_id": "mariana-muadi-bulabula",
+     "name": "Mariana Muadi Bulabula",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "12",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/bf949e9cb80ba80951251c6b33e88919T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 16.1,
+      "pts": 10,
+      "fgm": 5,
+      "fga": 8,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 2,
+      "dreb": 2,
+      "reb": 4,
+      "ast": 0,
+      "stl": 1,
+      "blk": 0,
+      "to": 0,
+      "pf": 3,
+      "pm": 9
+     }
+    },
+    "trinity-baptiste": {
+     "player_id": "trinity-baptiste",
+     "name": "Trinity Baptiste",
+     "team": "Angers",
+     "side": "home",
+     "jersey": "14",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/64bd9d7895cf631526cbc3f3184ebe57T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 26.3,
+      "pts": 8,
+      "fgm": 3,
+      "fga": 9,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 3,
+      "dreb": 4,
+      "reb": 7,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 2,
+      "pm": 2
+     }
+    },
+    "helene-jakovljevic": {
+     "player_id": "helene-jakovljevic",
+     "name": "Helene Jakovljevic",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "7",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/04427415f7aa8523fcc58d65d94e7458T1.jpg",
+     "position": "1",
+     "status": "played",
+     "stats": {
+      "min": 20.1,
+      "pts": 3,
+      "fgm": 1,
+      "fga": 6,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 1,
+      "dreb": 5,
+      "reb": 6,
+      "ast": 4,
+      "stl": 1,
+      "blk": 0,
+      "to": 3,
+      "pf": 0,
+      "pm": -8
+     }
+    },
+    "caroline-heriaud": {
+     "player_id": "caroline-heriaud",
+     "name": "Caroline Heriaud",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "6",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/19354626e3ce83570b94ba77fb4612deT1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 28,
+      "pts": 2,
+      "fgm": 0,
+      "fga": 5,
+      "tpm": 0,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 4,
+      "stl": 2,
+      "blk": 0,
+      "to": 1,
+      "pf": 0,
+      "pm": -1
+     }
+    },
+    "mathilde-selle": {
+     "player_id": "mathilde-selle",
+     "name": "Mathilde Selle",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "24",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/eb35a3f978f6cbb3be68f35d71dc9540T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 4.8,
+      "pts": 2,
+      "fgm": 1,
+      "fga": 1,
+      "tpm": 0,
+      "tpa": 0,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 0,
+      "pm": -6
+     }
+    },
+    "manaelle-yerbe": {
+     "player_id": "manaelle-yerbe",
+     "name": "Manaëlle Yerbé",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "18",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/9dc275ace13ae0e5d773dec5d6603d6fT1.jpg",
+     "position": "",
+     "status": "dnp",
+     "stats": null
+    },
+    "janice-albert": {
+     "player_id": "janice-albert",
+     "name": "Janice Albert",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "12",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/b72571a110ea92ef3e0ec2fed2dee29cT1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 19.9,
+      "pts": 7,
+      "fgm": 1,
+      "fga": 5,
+      "tpm": 1,
+      "tpa": 4,
+      "ftm": 4,
+      "fta": 4,
+      "oreb": 4,
+      "dreb": 0,
+      "reb": 4,
+      "ast": 1,
+      "stl": 1,
+      "blk": 1,
+      "to": 1,
+      "pf": 3,
+      "pm": -9
+     }
+    },
+    "masseny-kaba": {
+     "player_id": "masseny-kaba",
+     "name": "Masseny Kaba",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "5",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/a3cf875412d0587404c2f9fede7d8d70T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 28.8,
+      "pts": 17,
+      "fgm": 7,
+      "fga": 12,
+      "tpm": 1,
+      "tpa": 2,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 4,
+      "dreb": 2,
+      "reb": 6,
+      "ast": 1,
+      "stl": 0,
+      "blk": 0,
+      "to": 5,
+      "pf": 4,
+      "pm": -4
+     }
+    },
+    "harmoni-turner": {
+     "player_id": "harmoni-turner",
+     "name": "Harmoni Turner",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "14",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/cf47f21d34cc3af3d42f154c56131be5T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 30.4,
+      "pts": 15,
+      "fgm": 5,
+      "fga": 14,
+      "tpm": 2,
+      "tpa": 6,
+      "ftm": 3,
+      "fta": 4,
+      "oreb": 1,
+      "dreb": 8,
+      "reb": 9,
+      "ast": 0,
+      "stl": 0,
+      "blk": 0,
+      "to": 5,
+      "pf": 2,
+      "pm": -12
+     }
+    },
+    "dara-mabrey": {
+     "player_id": "dara-mabrey",
+     "name": "Dara Mabrey",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "10",
+     "starter": false,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/2e9f19b95ed04928a3e022e956b504b5T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 18.3,
+      "pts": 4,
+      "fgm": 1,
+      "fga": 3,
+      "tpm": 0,
+      "tpa": 1,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 1,
+      "reb": 1,
+      "ast": 3,
+      "stl": 0,
+      "blk": 0,
+      "to": 0,
+      "pf": 1,
+      "pm": -5
+     }
+    },
+    "susannah-rafiu": {
+     "player_id": "susannah-rafiu",
+     "name": "Susannah Rafiu",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "0",
+     "starter": true,
+     "photo": "https://images.statsengine.playbyplay.api.geniussports.com/a6cb4f5089d4197c7ca9208b7fe2e254T1.jpg",
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 30.4,
+      "pts": 9,
+      "fgm": 4,
+      "fga": 7,
+      "tpm": 1,
+      "tpa": 3,
+      "ftm": 0,
+      "fta": 0,
+      "oreb": 0,
+      "dreb": 3,
+      "reb": 3,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 2,
+      "pf": 4,
+      "pm": -7
+     }
+    },
+    "taylor-valladay": {
+     "player_id": "taylor-valladay",
+     "name": "Taylor Valladay",
+     "team": "Landerneau",
+     "side": "away",
+     "jersey": "2",
+     "starter": false,
+     "photo": null,
+     "position": "",
+     "status": "played",
+     "stats": {
+      "min": 19.5,
+      "pts": 10,
+      "fgm": 3,
+      "fga": 5,
+      "tpm": 2,
+      "tpa": 3,
+      "ftm": 2,
+      "fta": 2,
+      "oreb": 0,
+      "dreb": 0,
+      "reb": 0,
+      "ast": 2,
+      "stl": 1,
+      "blk": 0,
+      "to": 1,
+      "pf": 4,
+      "pm": -13
+     }
+    }
+   },
+   "validated": true,
+   "highlights": null
   },
   {
    "id": "2875546",
@@ -46903,7 +47543,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875539",
@@ -46929,7 +47570,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875540",
@@ -46955,7 +47597,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875543",
@@ -46981,7 +47624,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875547",
@@ -47007,7 +47651,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875542",
@@ -47033,7 +47678,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875413",
@@ -47059,7 +47705,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875548",
@@ -47085,7 +47732,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875552",
@@ -47111,7 +47759,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875553",
@@ -47137,7 +47786,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875554",
@@ -47163,7 +47813,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875555",
@@ -47189,7 +47840,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875549",
@@ -47215,7 +47867,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875556",
@@ -47241,7 +47894,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875559",
@@ -47267,7 +47921,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875560",
@@ -47293,7 +47948,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875564",
@@ -47319,7 +47975,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875557",
@@ -47345,7 +48002,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875563",
@@ -47371,7 +48029,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875422",
@@ -47397,7 +48056,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875567",
@@ -47423,7 +48083,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875568",
@@ -47449,7 +48110,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875571",
@@ -47475,7 +48137,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875573",
@@ -47501,7 +48164,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875575",
@@ -47527,7 +48191,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875572",
@@ -47553,7 +48218,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875594",
@@ -47579,7 +48245,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875576",
@@ -47605,7 +48272,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875582",
@@ -47631,7 +48299,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875593",
@@ -47657,7 +48326,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875595",
@@ -47683,7 +48353,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875597",
@@ -47709,7 +48380,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875598",
@@ -47735,7 +48407,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875599",
@@ -47761,7 +48434,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875600",
@@ -47787,7 +48461,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875602",
@@ -47813,7 +48488,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875603",
@@ -47839,7 +48515,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875601",
@@ -47865,7 +48542,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875607",
@@ -47891,7 +48569,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875608",
@@ -47917,7 +48596,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875609",
@@ -47943,7 +48623,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875610",
@@ -47969,7 +48650,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875611",
@@ -47995,7 +48677,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875606",
@@ -48021,7 +48704,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875612",
@@ -48047,7 +48731,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875613",
@@ -48073,7 +48758,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875614",
@@ -48099,7 +48785,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875615",
@@ -48125,7 +48812,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875616",
@@ -48151,7 +48839,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875617",
@@ -48177,7 +48866,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875619",
@@ -48203,7 +48893,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875620",
@@ -48229,7 +48920,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875621",
@@ -48255,7 +48947,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875622",
@@ -48281,7 +48974,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875623",
@@ -48307,7 +49001,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   },
   {
    "id": "2875624",
@@ -48333,7 +49028,8 @@
    },
    "played": false,
    "lines": {},
-   "validated": false
+   "validated": false,
+   "highlights": null
   }
  ]
 }
