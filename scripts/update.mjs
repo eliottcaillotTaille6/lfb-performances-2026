@@ -10,6 +10,7 @@ import fs from 'node:fs';
 import { fetchText, fetchJSON } from './lib/http.mjs';
 import { findFullGame, findRecap } from './lib/youtube.mjs';
 import { addRecords } from './lib/records.mjs';
+import { addBirthDates } from './lib/bio.mjs';
 
 const CAL_URL = 'https://basketlfb.com/laboulangerewonderligue/saison-reguliere/calendrier';
 const SITE = 'https://basketlfb.com';
@@ -212,6 +213,7 @@ for (const g of games) {
   }
 }
 const players = [...byPlayer.values()].sort((a, b) => a.name.localeCompare(b.name, 'fr'));
+errors.push(...await addBirthDates(players, games, Object.fromEntries(Object.entries(config.lfb_fiches ?? {}).filter(([k]) => !k.startsWith('_')))));
 fs.writeFileSync('data/players.json', JSON.stringify(players, null, 1) + '\n');
 const tens = (st) => ['pts', 'reb', 'ast', 'stl', 'blk'].filter((k) => st[k] >= 10).length;
 const perfs = games.flatMap((g) => Object.values(g.lines ?? {})).filter((l) => l.stats && (l.stats.pts >= (config.highlight?.points ?? 20) || tens(l.stats) >= 2)).length;

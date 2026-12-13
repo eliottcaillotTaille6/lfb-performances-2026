@@ -1,0 +1,805 @@
+{
+ "anna-ngo-ndjock": {
+  "fiche": "71688-anna-ngo-ndjock",
+  "dob": "1999-01-14",
+  "read": "2026-12-13"
+ },
+ "stella-colas": {
+  "fiche": "243817-stella-colas",
+  "dob": "2006-10-05",
+  "read": "2026-12-13"
+ },
+ "jessica-lindstrom": {
+  "fiche": "240576-jessica-lindstrom",
+  "dob": "1996-02-28",
+  "read": "2026-12-13"
+ },
+ "dominique-toussaint": {
+  "fiche": "284542-dominique-toussaint",
+  "dob": "1998-07-16",
+  "read": "2026-12-13"
+ },
+ "maeva-djaldi-tabdi": {
+  "fiche": "71595-maeva-djaldi-tabdi",
+  "dob": "1998-12-03",
+  "read": "2026-12-13"
+ },
+ "ines-pitarch-granel": {
+  "fiche": "255487-ines-pitarch-granel",
+  "dob": "2006-05-06",
+  "read": "2026-12-13"
+ },
+ "marie-paule-dally": {
+  "fiche": "71587-marie-paule-dally",
+  "dob": "1998-01-28",
+  "read": "2026-12-13"
+ },
+ "masseny-kaba": {
+  "fiche": "273342-masseny-kaba",
+  "dob": "1998-12-15",
+  "read": "2026-12-13"
+ },
+ "susannah-rafiu": {
+  "fiche": "317103-susannah-rafiu",
+  "dob": "2003-12-17",
+  "read": "2026-12-13"
+ },
+ "binta-drame": {
+  "fiche": "192091-binta-drame",
+  "dob": "2002-05-16",
+  "read": "2026-12-13"
+ },
+ "claire-dalstra": {
+  "fiche": "250577-claire-dalstra",
+  "dob": "2007-03-23",
+  "read": "2026-12-13"
+ },
+ "laura-ziegler": {
+  "fiche": "311799-laura-ziegler",
+  "dob": "2002-07-23",
+  "read": "2026-12-13"
+ },
+ "mckenzie-forbes": {
+  "fiche": "316714-mckenzie-forbes",
+  "dob": "2000-06-23",
+  "read": "2026-12-13"
+ },
+ "garance-rabot": {
+  "fiche": "206804-garance-rabot",
+  "dob": "2002-06-04",
+  "read": "2026-12-13"
+ },
+ "sarah-cisse": {
+  "fiche": "243833-sarah-cisse",
+  "dob": "2007-01-26",
+  "read": "2026-12-13"
+ },
+ "stella-johnson": {
+  "fiche": "190776-stella-johnson",
+  "dob": "1998-07-11",
+  "read": "2026-12-13"
+ },
+ "coline-franchelin": {
+  "fiche": "70023-coline-franchelin",
+  "dob": "1999-08-18",
+  "read": "2026-12-13"
+ },
+ "leck-olivia-yale": {
+  "fiche": "192101-leck-olivia-yale",
+  "dob": "2001-05-10",
+  "read": "2026-12-13"
+ },
+ "ainhoa-risacher": {
+  "fiche": "244041-ainhoa-risacher",
+  "dob": "2007-07-13",
+  "read": "2026-12-13"
+ },
+ "samantha-peytour": {
+  "fiche": "287513-samantha-peytour",
+  "dob": "2002-09-12",
+  "read": "2026-12-13"
+ },
+ "bethy-mununga": {
+  "fiche": "256614-bethy-mununga",
+  "dob": "1997-07-22",
+  "read": "2026-12-13"
+ },
+ "anaelle-dutat": {
+  "fiche": "203509-anaelle-dutat",
+  "dob": "2004-07-03",
+  "read": "2026-12-13"
+ },
+ "mariana-muadi-bulabula": {
+  "fiche": "287505-mariana-muadi-bulabula",
+  "dob": "1996-12-04",
+  "read": "2026-12-13"
+ },
+ "camille-droguet": {
+  "fiche": "174166-camille-droguet",
+  "dob": "1999-06-15",
+  "read": "2026-12-13"
+ },
+ "ashunae-durant": {
+  "fiche": "253026-ashunae-durant",
+  "dob": "1996-06-25",
+  "read": "2026-12-13"
+ },
+ "merveille-lokoka": {
+  "fiche": "256082-merveille-lokoka",
+  "dob": "2004-06-09",
+  "read": "2026-12-13"
+ },
+ "assitan-kone": {
+  "fiche": "62996-assitan-kone",
+  "dob": "1995-04-23",
+  "read": "2026-12-13"
+ },
+ "coralie-chabrier": {
+  "fiche": "179136-coralie-chabrier",
+  "dob": "2000-04-28",
+  "read": "2026-12-13"
+ },
+ "harmoni-turner": {
+  "fiche": "298193-harmoni-turner",
+  "dob": "2001-10-04",
+  "read": "2026-12-13"
+ },
+ "dayshanette-harris": {
+  "fiche": "287225-dayshanette-harris",
+  "dob": "2000-10-20",
+  "read": "2026-12-13"
+ },
+ "elena-zemoura": {
+  "fiche": "244754-elena-zemoura",
+  "dob": "2004-02-21",
+  "read": "2026-12-13"
+ },
+ "bria-hartley": {
+  "fiche": "179467-bria-hartley",
+  "dob": "1992-09-30",
+  "read": "2026-12-13"
+ },
+ "maria-steen-jespersen": {
+  "fiche": "242007-maria-jespersen",
+  "dob": "1994-01-06",
+  "read": "2026-12-13"
+ },
+ "stephanie-emma-kostowicz": {
+  "fiche": "256155-steph-kostowicz",
+  "dob": "1995-10-09",
+  "read": "2026-12-13"
+ },
+ "sydney-tamara-nicole-wallace": {
+  "fiche": "243714-sydney-wallace",
+  "dob": "1993-12-06",
+  "read": "2026-12-13"
+ },
+ "shakayla-nicole-thomas": {
+  "fiche": "232205-shakayla-thomas",
+  "dob": "1996-05-05",
+  "read": "2026-12-13"
+ },
+ "n-deye-maye-toure": {
+  "fiche": "181134-maye-toure",
+  "dob": "2002-03-04",
+  "read": "2026-12-13"
+ },
+ "molly-kaiser": {
+  "fiche": "297331-molly-gmasnoh-kaiser",
+  "dob": "2002-07-23",
+  "read": "2026-12-13"
+ },
+ "oumou-sallymata-diarisso": {
+  "fiche": "192124-oumou-diarisso",
+  "dob": "2003-05-01",
+  "read": "2026-12-13"
+ },
+ "marta-hermida-herraez": {
+  "fiche": "242147-marta-hermida",
+  "dob": "1997-05-20",
+  "read": "2026-12-13"
+ },
+ "murjanatu-musa": {
+  "fiche": "284536-murjanatu-liman-musa",
+  "dob": "2000-05-05",
+  "read": "2026-12-13"
+ },
+ "javyn-danae-nicholson": {
+  "fiche": "300098-javyn-nicholson",
+  "dob": "2001-08-02",
+  "read": "2026-12-13"
+ },
+ "ndjakalenga-mireille-mwenentamda-evans": {
+  "fiche": "311824-ndjakalenga-mwenentanda",
+  "dob": "2003-11-24",
+  "read": "2026-12-13"
+ },
+ "alberte-rimdal": {
+  "fiche": "316713-alberte-rimdal",
+  "dob": "2002-01-28",
+  "read": "2026-12-13"
+ },
+ "aleksa-gulbe": {
+  "fiche": "256118-aleksa-gulbe",
+  "dob": "2000-02-05",
+  "read": "2026-12-13"
+ },
+ "alia-mbock-mbock": {
+  "fiche": "256874-alia-mbock",
+  "dob": "2008-08-03",
+  "read": "2026-12-13"
+ },
+ "alix-duchet": {
+  "fiche": "68326-alix-duchet",
+  "dob": "1997-12-30",
+  "read": "2026-12-13"
+ },
+ "aminata-diagne": {
+  "fiche": "250573-aminata-diagne",
+  "dob": "2007-03-06",
+  "read": "2026-12-13"
+ },
+ "amourelle-victoria-cetout-fernandes-da-silva": {
+  "fiche": "253260-amourelle-cetout",
+  "dob": "2007-01-01",
+  "read": "2026-12-13"
+ },
+ "ana-maria-filip": {
+  "fiche": "68861-ana-maria-filip",
+  "dob": "1989-06-20",
+  "read": "2026-12-13"
+ },
+ "angie-nkodia": {
+  "fiche": "316716-angie-nkodia",
+  "dob": "2004-09-10",
+  "read": "2026-12-13"
+ },
+ "anna-mane": {
+  "fiche": "243948-anna-mane",
+  "dob": "2008-09-05",
+  "read": "2026-12-13"
+ },
+ "asianae-johnson": {
+  "fiche": "316717-asianae-johnson",
+  "dob": "2000-12-15",
+  "read": "2026-12-13"
+ },
+ "awa-trasi": {
+  "fiche": "71696-awa-geanne-trasi",
+  "dob": "1999-04-23",
+  "read": "2026-12-13"
+ },
+ "axelle-raggiri": {
+  "fiche": "243890-axelle-raggiri",
+  "dob": "2008-06-09",
+  "read": "2026-12-13"
+ },
+ "becky-massey": {
+  "fiche": "238402-becky-massey",
+  "dob": "2000-03-21",
+  "read": "2026-12-13"
+ },
+ "bella-murekatete": {
+  "fiche": "297370-bella-murekatete",
+  "dob": "2000-07-04",
+  "read": "2026-12-13"
+ },
+ "binta-doucoure": {
+  "fiche": "283853-binta-doucoure",
+  "dob": "2010-11-10",
+  "read": "2026-12-13"
+ },
+ "camille-sevaux": {
+  "fiche": "253302-camille-sevaux",
+  "dob": "2009-04-29",
+  "read": "2026-12-13"
+ },
+ "carla-cherry": {
+  "fiche": "316836-carla-cherry",
+  "dob": null,
+  "read": "2026-12-13"
+ },
+ "caroline-heriaud": {
+  "fiche": "75592-caroline-heriaud",
+  "dob": "1996-12-22",
+  "read": "2026-12-13"
+ },
+ "celia-cardenal": {
+  "fiche": "206536-celia-cardenal",
+  "dob": "2002-05-23",
+  "read": "2026-12-13"
+ },
+ "celine-hortense-gomis": {
+  "fiche": "316838-hortense-gomis",
+  "dob": "2008-04-30",
+  "read": "2026-12-13",
+  "source": "fiche FIBA 415676 (même nom, club C'Chartres Metropole Basket Feminin)"
+ },
+ "chloe-diawara-darnis": {
+  "fiche": "319588-chloe-diawara-darnis",
+  "dob": null,
+  "read": "2026-12-13"
+ },
+ "clarisse-legrand": {
+  "fiche": "63014-clarisse-legrand",
+  "dob": "1996-04-28",
+  "read": "2026-12-13"
+ },
+ "dara-mabrey": {
+  "fiche": "311878-dara-mabrey",
+  "dob": "1999-12-21",
+  "read": "2026-12-13"
+ },
+ "elise-marie": {
+  "fiche": "59915-elise-marie",
+  "dob": "1995-07-22",
+  "read": "2026-12-13"
+ },
+ "elodie-naigre": {
+  "fiche": "59841-elodie-naigre",
+  "dob": "1995-06-04",
+  "read": "2026-12-13"
+ },
+ "elsie-nelhomme": {
+  "fiche": "291391-elsie-nelhomme",
+  "dob": "2004-06-25",
+  "read": "2026-12-13"
+ },
+ "emma-cariou": {
+  "fiche": "299948-emma-cariou",
+  "dob": "2008-09-04",
+  "read": "2026-12-13"
+ },
+ "emma-dechanoz": {
+  "fiche": "243847-emma-dechanoz",
+  "dob": "2007-03-03",
+  "read": "2026-12-13"
+ },
+ "emma-peytour": {
+  "fiche": "192086-emma-peytour",
+  "dob": "2000-08-11",
+  "read": "2026-12-13"
+ },
+ "emmy-costes": {
+  "fiche": "317093-emmy-costes",
+  "dob": null,
+  "read": "2026-12-13"
+ },
+ "eva-bach": {
+  "fiche": "243945-eva-bach",
+  "dob": "2008-08-29",
+  "read": "2026-12-13"
+ },
+ "eve-de-christophie-mahoutou": {
+  "fiche": "188586-eve-mahoutou",
+  "dob": "2001-03-26",
+  "read": "2026-12-13"
+ },
+ "hawa-komara": {
+  "fiche": "206805-hawa-komara",
+  "dob": "2003-08-22",
+  "read": "2026-12-13"
+ },
+ "helene-jakovljevic": {
+  "fiche": "72123-helene-jakovljevic",
+  "dob": "2000-10-05",
+  "read": "2026-12-13"
+ },
+ "isabelle-strunc": {
+  "fiche": "58285-isabelle-strunc",
+  "dob": "1991-03-08",
+  "read": "2026-12-13"
+ },
+ "jade-bienvenu": {
+  "fiche": "283742-jade-bienvenu",
+  "dob": "2010-03-22",
+  "read": "2026-12-13"
+ },
+ "janice-albert": {
+  "fiche": "244076-janice-albert",
+  "dob": "2007-10-16",
+  "read": "2026-12-13"
+ },
+ "jasmine-bailey": {
+  "fiche": "179152-jasmine-bailey",
+  "dob": "1990-02-14",
+  "read": "2026-12-13"
+ },
+ "jasmine-thomas": {
+  "fiche": "245101-jasmine-thomas",
+  "dob": "1991-11-24",
+  "read": "2026-12-13"
+ },
+ "jayssie-alicia-de-pina-monteiro": {
+  "read": "2026-12-13"
+ },
+ "jessica-blanche-mavambou": {
+  "fiche": "243229-jessica-mavambou",
+  "dob": "2000-04-21",
+  "read": "2026-12-13"
+ },
+ "joana-konate": {
+  "fiche": "253279-joana-konate",
+  "dob": "2009-10-18",
+  "read": "2026-12-13"
+ },
+ "julia-marthi-toffolon": {
+  "fiche": "244078-julia-marthi-toffolon",
+  "dob": "2007-04-09",
+  "read": "2026-12-13"
+ },
+ "julie-pospisilova": {
+  "fiche": "188597-julie-pospisilova",
+  "dob": "1999-06-20",
+  "read": "2026-12-13"
+ },
+ "kiara-nardozzi": {
+  "read": "2026-12-13"
+ },
+ "klaudia-papp": {
+  "fiche": "287683-klaudia-papp",
+  "dob": "1995-10-04",
+  "read": "2026-12-13"
+ },
+ "koi-love": {
+  "fiche": "300060-koi-love",
+  "dob": "2001-08-18",
+  "read": "2026-12-13"
+ },
+ "kylee-shook": {
+  "fiche": "190127-kylee-shook",
+  "dob": "1998-03-18",
+  "read": "2026-12-13"
+ },
+ "laetitia-guapo": {
+  "fiche": "63030-laetitia-guapo",
+  "dob": "1995-10-25",
+  "read": "2026-12-13"
+ },
+ "lafia-bagayoko": {
+  "fiche": "316837-lafia-bagayoko",
+  "dob": null,
+  "read": "2026-12-13"
+ },
+ "lamia-h-saina": {
+  "read": "2026-12-13"
+ },
+ "laura-evrard": {
+  "fiche": "212696-laura-evrard",
+  "dob": "2004-09-24",
+  "read": "2026-12-13"
+ },
+ "laura-mendez-camps": {
+  "fiche": "242200-laura-mendez",
+  "dob": "2001-10-21",
+  "read": "2026-12-13"
+ },
+ "laura-zolper": {
+  "fiche": "316715-laura-zolper",
+  "dob": "2001-01-16",
+  "read": "2026-12-13"
+ },
+ "lea-cortana": {
+  "fiche": "317104-lea-cortana",
+  "dob": "2008-04-21",
+  "read": "2026-12-13",
+  "source": "fiche FIBA 424719 (même nom, club Landerneau Bretagne Basket)"
+ },
+ "lea-fontanelle": {
+  "fiche": "243909-lea-fontanelle",
+  "dob": "2007-11-20",
+  "read": "2026-12-13"
+ },
+ "leane-tardy": {
+  "fiche": "309860-leane-tardy",
+  "dob": "2006-10-08",
+  "read": "2026-12-13"
+ },
+ "liliana-banaszak": {
+  "fiche": "256930-liliana-banaszak",
+  "dob": "2000-03-22",
+  "read": "2026-12-13"
+ },
+ "lina-sardi-lakedja": {
+  "fiche": "244024-lina-sardi-lakedja",
+  "dob": "2008-04-07",
+  "read": "2026-12-13"
+ },
+ "liya-tetka": {
+  "read": "2026-12-13",
+  "dob": "2009-02-14",
+  "source": "fiche FIBA 392929 (même nom, club Charnay Basket)"
+ },
+ "lola-dely": {
+  "fiche": "311173-lola-dely",
+  "dob": "2007-08-04",
+  "read": "2026-12-13"
+ },
+ "lou-anne-laisney": {
+  "fiche": "311033-lou-anne-laisney",
+  "dob": "2008-08-15",
+  "read": "2026-12-13"
+ },
+ "louann-richeter": {
+  "read": "2026-12-13"
+ },
+ "louise-bussiere": {
+  "fiche": "179132-louise-bussiere",
+  "dob": "2002-08-07",
+  "read": "2026-12-13"
+ },
+ "lucie-darre": {
+  "fiche": "243937-lucie-darre",
+  "dob": "2008-10-11",
+  "read": "2026-12-13"
+ },
+ "maelie-butez": {
+  "fiche": "243904-maelie-butez",
+  "dob": "2007-12-18",
+  "read": "2026-12-13"
+ },
+ "maelynn-elmira": {
+  "fiche": "269184-maelynn-elmira-eudaric",
+  "dob": "2005-07-27",
+  "read": "2026-12-13"
+ },
+ "maelys-dupont": {
+  "read": "2026-12-13",
+  "dob": "2007-11-08",
+  "source": "fiche FIBA 403425 (même nom, club BLMA)"
+ },
+ "maewenn-poilve": {
+  "fiche": "244030-maewenn-poilve",
+  "dob": "2007-12-04",
+  "read": "2026-12-13"
+ },
+ "maia-hirsch": {
+  "fiche": "239554-maia-hirsch",
+  "dob": "2003-11-13",
+  "read": "2026-12-13"
+ },
+ "manaelle-yerbe": {
+  "fiche": "253093-manaelle-yerbe",
+  "dob": "2004-08-18",
+  "read": "2026-12-13"
+ },
+ "manoe-cisse": {
+  "fiche": "204291-manoe-cisse",
+  "dob": "2004-05-08",
+  "read": "2026-12-13"
+ },
+ "manon-greusard": {
+  "fiche": "243947-manon-greusard",
+  "dob": "2008-01-31",
+  "read": "2026-12-13"
+ },
+ "margaux-raimbault": {
+  "fiche": "244107-margaux-raimbault",
+  "dob": "2008-06-04",
+  "read": "2026-12-13"
+ },
+ "margot-de-freitas": {
+  "fiche": "192123-margot-de-freitas",
+  "dob": "2000-04-02",
+  "read": "2026-12-13"
+ },
+ "mariama-daramy": {
+  "fiche": "192103-mariama-daramy",
+  "dob": "2002-08-11",
+  "read": "2026-12-13"
+ },
+ "marie-eve-paget": {
+  "fiche": "55928-marie-eve-paget",
+  "dob": "1994-11-28",
+  "read": "2026-12-13"
+ },
+ "marie-michelle-milapie": {
+  "fiche": "66055-marie-michelle-milapie",
+  "dob": "1996-02-06",
+  "read": "2026-12-13"
+ },
+ "marie-pardon": {
+  "fiche": "179128-marie-pardon",
+  "dob": "2001-01-05",
+  "read": "2026-12-13"
+ },
+ "maroussia-droguet": {
+  "fiche": "192093-maroussia-droguet",
+  "dob": "2001-01-11",
+  "read": "2026-12-13"
+ },
+ "maryama-m-baye": {
+  "read": "2026-12-13",
+  "dob": "2008-07-07",
+  "source": "fiche FIBA 369127 (même nom, club BLMA)"
+ },
+ "mathilde-domenger": {
+  "fiche": "181635-mathilde-domenger",
+  "dob": "2001-04-22",
+  "read": "2026-12-13"
+ },
+ "mathilde-selle": {
+  "fiche": "274385-mathilde-selle",
+  "dob": "2006-04-07",
+  "read": "2026-12-13"
+ },
+ "mikayla-cowling": {
+  "fiche": "206545-mikayla-cowling",
+  "dob": "1996-09-04",
+  "read": "2026-12-13"
+ },
+ "morgane-armant": {
+  "fiche": "73134-morgane-armant",
+  "dob": "1999-09-22",
+  "read": "2026-12-13"
+ },
+ "mousdandy-djaldi-tabdi": {
+  "fiche": "63008-clarince-djaldi-tabdi",
+  "dob": "1995-12-06",
+  "read": "2026-12-13"
+ },
+ "naelle-boudhil": {
+  "read": "2026-12-13",
+  "dob": "2007-05-10",
+  "source": "fiche FIBA 424729 (même nom, club Landerneau Bretagne Basket)"
+ },
+ "naema-kouadio": {
+  "fiche": "287657-naema-aya-kouadio",
+  "dob": "2006-09-17",
+  "read": "2026-12-13"
+ },
+ "naomi-mbandu": {
+  "fiche": "70031-naomi-mbandu",
+  "dob": "1999-01-19",
+  "read": "2026-12-13"
+ },
+ "nathalie-desset": {
+  "fiche": "244848-nathalie-desset",
+  "dob": "2005-03-21",
+  "read": "2026-12-13"
+ },
+ "nina-guilbaud": {
+  "read": "2026-12-13",
+  "dob": "2007-02-24",
+  "source": "fiche FIBA 427794 (même nom, club Charnay Basket)"
+ },
+ "noemie-brochant": {
+  "fiche": "68650-noemie-brochant",
+  "dob": "1999-10-25",
+  "read": "2026-12-13"
+ },
+ "penda-diagne": {
+  "fiche": "316736-penda-diagne",
+  "dob": null,
+  "read": "2026-12-13"
+ },
+ "racky-camara": {
+  "fiche": "244129-racky-camara",
+  "dob": "2009-07-18",
+  "read": "2026-12-13"
+ },
+ "rayana-ben-ammar": {
+  "read": "2026-12-13"
+ },
+ "rokia-bamba": {
+  "fiche": "244080-rokia-bamba",
+  "dob": "2008-08-18",
+  "read": "2026-12-13"
+ },
+ "romane-bernies": {
+  "fiche": "55912-romane-bernies",
+  "dob": "1993-06-27",
+  "read": "2026-12-13"
+ },
+ "roxane-cauvin": {
+  "read": "2026-12-13"
+ },
+ "samantha-breen": {
+  "fiche": "298196-samantha-breen",
+  "dob": "1999-08-10",
+  "read": "2026-12-13"
+ },
+ "sara-chevaugeon": {
+  "fiche": "55924-sara-chevaugeon",
+  "dob": "1993-02-12",
+  "read": "2026-12-13"
+ },
+ "sara-majstorovic": {
+  "fiche": "253361-sara-majstorovic",
+  "dob": "2009-08-30",
+  "read": "2026-12-13"
+ },
+ "shaina-pellington": {
+  "fiche": "239447-shaina-pellington",
+  "dob": "1999-06-01",
+  "read": "2026-12-13"
+ },
+ "shinesse-kourouma": {
+  "fiche": "244134-shinesse-kourouma",
+  "dob": "2008-05-14",
+  "read": "2026-12-13"
+ },
+ "sixtine-macquet": {
+  "fiche": "181084-sixtine-macquet",
+  "dob": "2000-12-05",
+  "read": "2026-12-13"
+ },
+ "sophia-elenga": {
+  "fiche": "59931-sophia-elenga",
+  "dob": "1995-06-01",
+  "read": "2026-12-13"
+ },
+ "taya-reimer": {
+  "fiche": "251116-taya-reimer",
+  "dob": "1995-08-24",
+  "read": "2026-12-13"
+ },
+ "taylor-janee-murray": {
+  "fiche": "256919-taylor-murray",
+  "dob": "1997-01-29",
+  "read": "2026-12-13"
+ },
+ "taylor-murray": {
+  "fiche": "256919-taylor-murray",
+  "dob": "1997-01-29",
+  "read": "2026-12-13"
+ },
+ "taylor-valladay": {
+  "fiche": "319722-taylor-valladay",
+  "dob": null,
+  "read": "2026-12-13"
+ },
+ "tenin-magassa": {
+  "fiche": "192165-tenin-magassa",
+  "dob": "2001-09-19",
+  "read": "2026-12-13"
+ },
+ "teyanna-yombo-gboto": {
+  "fiche": "253377-teyanna-yombo-gboto",
+  "dob": "2009-03-16",
+  "read": "2026-12-13"
+ },
+ "thelma-leray": {
+  "fiche": "243997-thelma-leray",
+  "dob": "2008-04-01",
+  "read": "2026-12-13"
+ },
+ "tiffany-clarke": {
+  "fiche": "192141-tiffany-clarke",
+  "dob": "1991-02-05",
+  "read": "2026-12-13"
+ },
+ "tilise-boisseron": {
+  "fiche": "192146-tilise-boisseron",
+  "dob": "1998-11-23",
+  "read": "2026-12-13"
+ },
+ "trinity-baptiste": {
+  "fiche": "256926-trinity-baptiste",
+  "dob": "1998-06-15",
+  "read": "2026-12-13"
+ },
+ "trinity-san-antonio": {
+  "fiche": "255701-trinity-san-antonio",
+  "dob": "2003-10-28",
+  "read": "2026-12-13"
+ },
+ "vaciana-gomis": {
+  "fiche": "179134-vaciana-gomis",
+  "dob": "2002-12-20",
+  "read": "2026-12-13"
+ },
+ "wallen-rhennam": {
+  "fiche": "243912-wallen-rhennam",
+  "dob": "2008-10-21",
+  "read": "2026-12-13"
+ },
+ "yvanna-enjolvy": {
+  "fiche": "243734-yvanna-enjolvy",
+  "dob": "2001-10-27",
+  "read": "2026-12-13"
+ },
+ "zainabe-diallo": {
+  "read": "2026-12-13"
+ }
+}

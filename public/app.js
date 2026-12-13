@@ -18,7 +18,12 @@ const dateShortFR = (ymd) => noon(ymd).toLocaleDateString('fr-FR', { day: 'numer
 const timeParis = (utc) =>
   new Date(utc).toLocaleTimeString('fr-FR', { hour: '2-digit', minute: '2-digit', timeZone: 'Europe/Paris' }).replace(':', ' h ');
 const kickoff = (g) => (g.tipoff_utc ? `${timeParis(g.tipoff_utc)} (Paris)` : '');
-const age = (dob) => (dob ? Math.floor((Date.now() - Date.parse(dob)) / (365.25 * 86400000)) : null);
+const age = (dob) => {   // âge exact (anniversaire compris), date de Paris
+  if (!dob) return null;
+  const [y, m, d] = dob.split('-').map(Number);
+  const [ty, tm, td] = new Date().toLocaleDateString('sv-SE', { timeZone: 'Europe/Paris' }).split('-').map(Number);
+  return ty - y - (tm < m || (tm === m && td < d) ? 1 : 0);
+};
 
 // Postes FIBA en français
 const POSTES = {
@@ -307,6 +312,7 @@ function pagePlayer(id) {
   const bio = [
     ['Club', p.club], ['Autres clubs cette saison', p.clubs?.filter((c) => c !== p.club).join(', ')],
     ['Numéro', p.number], ['Poste', poste(p.position)],
+    ['Naissance', p.dob ? `${dateFR(p.dob, { day: 'numeric', month: 'long', year: 'numeric' })} (${age(p.dob)} ans)` : ''],
   ].filter(([, v]) => v);
   const av = (k, v) => `<div class="avg"><div class="v">${v}</div><div class="k">${k}</div></div>`;
   const block = (a) => `<div class="averages">
