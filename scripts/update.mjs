@@ -8,7 +8,7 @@
 // - stats : fibalivestats.dcd.shared.geniussports.com/data/<id>/data.json (box score officiel de la feuille de match)
 import fs from 'node:fs';
 import { fetchText, fetchJSON } from './lib/http.mjs';
-import { findFullGame } from './lib/youtube.mjs';
+import { findFullGame, findRecap } from './lib/youtube.mjs';
 import { addRecords } from './lib/records.mjs';
 
 const CAL_URL = 'https://basketlfb.com/laboulangerewonderligue/saison-reguliere/calendrier';
@@ -150,6 +150,16 @@ for (const c of calendar) {
       if (url) g.youtube = { url, kind: 'full', source: 'recherche YouTube' };
     } catch (e) {
       errors.push(`Recherche YouTube ${c.home.name} – ${c.away.name} : ${e.message}`);
+    }
+  }
+  // résumé officiel LFB TV ([RECAP]) : affiché quand il n'y a pas de match complet, gardé une fois trouvé
+  g.highlights = prev?.highlights?.url ? prev.highlights : null;
+  if (played && !g.highlights && !g.youtube) {
+    try {
+      const hit = await findRecap(c);
+      if (hit) g.highlights = { ...hit, kind: 'highlights', source: 'recherche YouTube' };
+    } catch (e) {
+      errors.push(`Recherche du résumé ${c.home.name} – ${c.away.name} : ${e.message}`);
     }
   }
   // match validé dont le score n'a pas changé : rien à relire

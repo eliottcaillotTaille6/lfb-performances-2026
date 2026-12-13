@@ -58,7 +58,7 @@ function youtubeLinks(g) {
   const yt = state.config.youtube ?? {};
   // Un seul bouton : le match complet trouvé par le pipeline, sinon le résumé, sinon la recherche sur la chaîne officielle.
   const v = g.youtube?.url ? g.youtube : g.highlights?.url ? g.highlights : null;
-  if (v) return [{ label: yt.label ?? 'YouTube', url: v.url, title: v.title }];
+  if (v) return [{ label: v === g.highlights ? 'Résumé' : yt.label ?? 'YouTube', url: v.url, title: v.title }];
   const query = `${g.home.name} - ${g.away.name}`;
   return [{ label: yt.label ?? 'YouTube', url: `${yt.search_url ?? 'https://www.youtube.com/results?search_query='}${encodeURIComponent(query)}`, title: 'Recherche sur la chaîne YouTube officielle' }];
 }

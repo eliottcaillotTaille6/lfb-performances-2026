@@ -46840,7 +46840,14 @@
      }
     }
    },
-   "validated": true
+   "validated": true,
+   "highlights": {
+    "url": "https://www.youtube.com/watch?v=mL0i-aVwLjQ",
+    "title": "[RECAP] Bourges - Lattes Montpellier | J13 La Boulangère Wonderligue 2026-2027",
+    "duration_s": 590,
+    "kind": "highlights",
+    "source": "recherche YouTube"
+   }
   },
   {
    "id": "2875528",
