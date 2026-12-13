@@ -625,7 +625,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -703,6 +703,13 @@
       "opp": "@ Landerneau",
       "league": "LBWL",
       "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 13
      },
      {
       "date": "2026-10-14",
@@ -786,7 +793,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -864,6 +871,13 @@
       "opp": "@ Landerneau",
       "league": "LBWL",
       "pts": 21
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 15
      },
      {
       "date": "2026-10-14",
@@ -983,7 +997,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -1061,6 +1075,13 @@
       "opp": "@ Landerneau",
       "league": "LBWL",
       "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 29
      },
      {
       "date": "2026-10-14",
@@ -2068,7 +2089,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -2141,6 +2162,13 @@
       "pts": 3
      },
      {
+      "date": null,
+      "match_id": "876572",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
       "date": "2026-10-15",
       "match_id": "883512",
       "opp": "vs Ensino Lugo",
@@ -2208,7 +2236,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -2293,6 +2321,13 @@
       "opp": "vs Charnay",
       "league": "LBWL",
       "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 20
      },
      {
       "date": "2026-10-15",
@@ -2425,7 +2460,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -2503,6 +2538,13 @@
       "opp": "vs Charnay",
       "league": "LBWL",
       "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 15
      },
      {
       "date": "2026-10-15",
@@ -5093,7 +5135,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -5164,6 +5206,13 @@
       "opp": "@ Landerneau",
       "league": "LBWL",
       "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "vs Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 15
      },
      {
       "date": "2026-10-14",
@@ -5250,7 +5299,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -5326,6 +5375,13 @@
       "date": null,
       "match_id": "876566",
       "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "vs Lattes Montpellier",
       "league": "LBWL",
       "pts": 7
      },
@@ -5688,7 +5744,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-13",
     "rows": [
      {
       "date": null,
@@ -5773,6 +5829,13 @@
       "opp": "vs Charnay",
       "league": "LBWL",
       "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876572",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 5
      },
      {
       "date": "2026-10-15",
