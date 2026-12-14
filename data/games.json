@@ -46331,7 +46331,12 @@
     "code": "MTP",
     "score": 85
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=KWoP1zm-MqA",
+    "kind": "full",
+    "source": "lien donné par l’éditeur",
+    "title": "[REPLAY] Bourges - Lattes Montpellier | J13 La Boulangère Wonderligue 2026-2027"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875529/",
     "lfb": "https://basketlfb.com/laboulangerewonderligue/saison-reguliere/match/876572-bourges-lattes-montpellier"
