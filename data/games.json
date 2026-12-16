@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T06:44:50.422Z",
+ "updated": "2026-12-16T22:00:41.399Z",
  "season": "2026-27",
  "games": [
   {
@@ -43787,7 +43787,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=cUFf4Aah_ZM",
     "kind": "full",
-    "source": "recherche YouTube"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875538/",
@@ -46334,8 +46334,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=KWoP1zm-MqA",
     "kind": "full",
-    "source": "lien donné par l’éditeur",
-    "title": "[REPLAY] Bourges - Lattes Montpellier | J13 La Boulangère Wonderligue 2026-2027"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875529/",
@@ -47822,6 +47821,33 @@
    "highlights": null
   },
   {
+   "id": "2875549",
+   "date": "2027-01-10",
+   "tipoff_utc": "2027-01-10T14:15:00.000Z",
+   "round": 15,
+   "home": {
+    "logo": "https://www.proballers.com/media/team/2654.svg",
+    "name": "Bourges",
+    "code": "BOU",
+    "score": null
+   },
+   "away": {
+    "logo": "https://www.proballers.com/media/team/2659.svg",
+    "name": "Lyon",
+    "code": "LYO",
+    "score": null
+   },
+   "youtube": null,
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875549/",
+    "lfb": null
+   },
+   "played": false,
+   "lines": {},
+   "validated": false,
+   "highlights": null
+  },
+  {
    "id": "2875555",
    "date": "2027-01-10",
    "tipoff_utc": "2027-01-10T14:15:00.000Z",
@@ -47841,33 +47867,6 @@
    "youtube": null,
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875555/",
-    "lfb": null
-   },
-   "played": false,
-   "lines": {},
-   "validated": false,
-   "highlights": null
-  },
-  {
-   "id": "2875549",
-   "date": "2027-01-10",
-   "tipoff_utc": "2027-01-10T15:00:00.000Z",
-   "round": 15,
-   "home": {
-    "logo": "https://www.proballers.com/media/team/2654.svg",
-    "name": "Bourges",
-    "code": "BOU",
-    "score": null
-   },
-   "away": {
-    "logo": "https://www.proballers.com/media/team/2659.svg",
-    "name": "Lyon",
-    "code": "LYO",
-    "score": null
-   },
-   "youtube": null,
-   "links": {
-    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875549/",
     "lfb": null
    },
    "played": false,
@@ -47931,8 +47930,8 @@
   },
   {
    "id": "2875560",
-   "date": "2027-01-16",
-   "tipoff_utc": "2027-01-16T19:00:00.000Z",
+   "date": "2027-01-17",
+   "tipoff_utc": "2027-01-17T14:30:00.000Z",
    "round": 16,
    "home": {
     "logo": "https://www.proballers.com/media/team/13330.svg",
