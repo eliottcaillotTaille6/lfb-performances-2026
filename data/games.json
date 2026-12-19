@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:03:43.260Z",
+ "updated": "2026-12-19T22:18:34.285Z",
  "season": "2026-27",
  "games": [
   {
@@ -47567,7 +47567,11 @@
     "code": "ANG",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=Moql1aLtW1M",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875539/",
     "lfb": null
@@ -47594,7 +47598,11 @@
     "code": "BOU",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=RVfCiU3S2xw",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875540/",
     "lfb": null
@@ -47621,7 +47629,11 @@
     "code": "LTM",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=sHIUoUVTCRw",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875543/",
     "lfb": null
@@ -47648,7 +47660,11 @@
     "code": "VIL",
     "score": null
    },
-   "youtube": null,
+   "youtube": {
+    "url": "https://www.youtube.com/watch?v=YwsruOAneBQ",
+    "kind": "full",
+    "source": "calendrier LFB"
+   },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875547/",
     "lfb": null
@@ -48038,8 +48054,8 @@
   },
   {
    "id": "2875422",
-   "date": "2027-01-20",
-   "tipoff_utc": "2027-01-20T19:00:00.000Z",
+   "date": "2027-01-21",
+   "tipoff_utc": "2027-01-21T18:00:00.000Z",
    "round": 4,
    "home": {
     "logo": "https://www.proballers.com/media/team/13659.svg",
