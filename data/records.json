@@ -27,7 +27,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -121,44 +121,58 @@
       "pts": 8
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 27
+     },
+     {
+      "date": null,
+      "match_id": "948459",
+      "opp": "@ Trith-Saint-Léger",
+      "league": "CdF-F",
+      "pts": 18
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883416",
-      "opp": "vs DSK Basketball Brandys",
+      "opp": "vs DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 10
      },
      {
       "date": "2026-10-28",
       "match_id": "883419",
-      "opp": "@ Besiktas BOA",
+      "opp": "@ Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 15
      },
      {
       "date": "2026-11-04",
       "match_id": "883422",
-      "opp": "@ DSK Basketball Brandys",
+      "opp": "@ DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 13
      },
      {
       "date": "2026-11-25",
       "match_id": "883418",
-      "opp": "@ Maccabi Bnot Ashdod",
+      "opp": "@ Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 6
      },
      {
       "date": "2026-11-26",
       "match_id": "883424",
-      "opp": "vs Maccabi Bnot Ashdod",
+      "opp": "vs Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 4
      },
      {
       "date": "2026-12-02",
       "match_id": "883425",
-      "opp": "vs Besiktas BOA",
+      "opp": "vs Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 19
      }
@@ -188,7 +202,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -275,44 +289,58 @@
       "pts": 18
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "948459",
+      "opp": "@ Trith-Saint-Léger",
+      "league": "CdF-F",
+      "pts": 12
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883416",
-      "opp": "vs DSK Basketball Brandys",
+      "opp": "vs DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
      {
       "date": "2026-10-28",
       "match_id": "883419",
-      "opp": "@ Besiktas BOA",
+      "opp": "@ Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 5
      },
      {
       "date": "2026-11-04",
       "match_id": "883422",
-      "opp": "@ DSK Basketball Brandys",
+      "opp": "@ DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 8
      },
      {
       "date": "2026-11-25",
       "match_id": "883418",
-      "opp": "@ Maccabi Bnot Ashdod",
+      "opp": "@ Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 0
      },
      {
       "date": "2026-11-26",
       "match_id": "883424",
-      "opp": "vs Maccabi Bnot Ashdod",
+      "opp": "vs Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 4
      },
      {
       "date": "2026-12-02",
       "match_id": "883425",
-      "opp": "vs Besiktas BOA",
+      "opp": "vs Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
@@ -625,7 +653,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -712,44 +740,51 @@
       "pts": 13
      },
      {
+      "date": null,
+      "match_id": "876578",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883359",
-      "opp": "@ ZVVZ USK Praha",
+      "opp": "@ ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 11
      },
      {
       "date": "2026-10-21",
       "match_id": "883368",
-      "opp": "vs Emlak Konut SK",
+      "opp": "vs Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 11
      },
      {
       "date": "2026-10-28",
       "match_id": "883372",
-      "opp": "@ AZS UMCS Lublin",
+      "opp": "@ AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 13
      },
      {
       "date": "2026-11-03",
       "match_id": "883384",
-      "opp": "vs ZVVZ USK Praha",
+      "opp": "vs ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 0
      },
      {
       "date": "2026-11-25",
       "match_id": "883390",
-      "opp": "@ Emlak Konut SK",
+      "opp": "@ Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 9
      },
      {
       "date": "2026-12-02",
       "match_id": "883402",
-      "opp": "vs AZS UMCS Lublin",
+      "opp": "vs AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 15
      },
@@ -793,7 +828,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -880,44 +915,51 @@
       "pts": 15
      },
      {
+      "date": null,
+      "match_id": "876578",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883359",
-      "opp": "@ ZVVZ USK Praha",
+      "opp": "@ ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 4
      },
      {
       "date": "2026-10-21",
       "match_id": "883368",
-      "opp": "vs Emlak Konut SK",
+      "opp": "vs Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 15
      },
      {
       "date": "2026-10-28",
       "match_id": "883372",
-      "opp": "@ AZS UMCS Lublin",
+      "opp": "@ AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 12
      },
      {
       "date": "2026-11-03",
       "match_id": "883384",
-      "opp": "vs ZVVZ USK Praha",
+      "opp": "vs ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 10
      },
      {
       "date": "2026-11-25",
       "match_id": "883390",
-      "opp": "@ Emlak Konut SK",
+      "opp": "@ Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 2
      },
      {
       "date": "2026-12-02",
       "match_id": "883402",
-      "opp": "vs AZS UMCS Lublin",
+      "opp": "vs AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 18
      },
@@ -997,7 +1039,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -1084,44 +1126,51 @@
       "pts": 29
      },
      {
+      "date": null,
+      "match_id": "876578",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883359",
-      "opp": "@ ZVVZ USK Praha",
+      "opp": "@ ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 8
      },
      {
       "date": "2026-10-21",
       "match_id": "883368",
-      "opp": "vs Emlak Konut SK",
+      "opp": "vs Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 22
      },
      {
       "date": "2026-10-28",
       "match_id": "883372",
-      "opp": "@ AZS UMCS Lublin",
+      "opp": "@ AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 16
      },
      {
       "date": "2026-11-03",
       "match_id": "883384",
-      "opp": "vs ZVVZ USK Praha",
+      "opp": "vs ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 15
      },
      {
       "date": "2026-11-25",
       "match_id": "883390",
-      "opp": "@ Emlak Konut SK",
+      "opp": "@ Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 11
      },
      {
       "date": "2026-12-02",
       "match_id": "883402",
-      "opp": "vs AZS UMCS Lublin",
+      "opp": "vs AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 15
      },
@@ -1171,7 +1220,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -1265,44 +1314,51 @@
       "pts": 17
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883488",
-      "opp": "@ ENEA AZS Politechnika Poznan",
+      "opp": "@ ENEA AZS Politechnika Poznan (W)",
       "league": "EU-2 (W)",
       "pts": 3
      },
      {
       "date": "2026-10-22",
       "match_id": "883489",
-      "opp": "vs BCF Elfic Fribourg",
+      "opp": "vs BCF Elfic Fribourg (W)",
       "league": "EU-2 (W)",
       "pts": 20
      },
      {
       "date": "2026-10-29",
       "match_id": "883492",
-      "opp": "vs BC Castelnuovo Scrivia",
+      "opp": "vs BC Castelnuovo Scrivia (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
      {
       "date": "2026-11-04",
       "match_id": "883494",
-      "opp": "vs ENEA AZS Politechnika Poznan",
+      "opp": "vs ENEA AZS Politechnika Poznan (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-11-25",
       "match_id": "883495",
-      "opp": "@ BCF Elfic Fribourg",
+      "opp": "@ BCF Elfic Fribourg (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-12-02",
       "match_id": "883498",
-      "opp": "@ BC Castelnuovo Scrivia",
+      "opp": "@ BC Castelnuovo Scrivia (W)",
       "league": "EU-2 (W)",
       "pts": 22
      }
@@ -1317,7 +1373,7 @@
     "career": null
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -1411,44 +1467,58 @@
       "pts": 9
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "948456",
+      "opp": "@ Voiron",
+      "league": "CdF-F",
+      "pts": 6
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883488",
-      "opp": "@ ENEA AZS Politechnika Poznan",
+      "opp": "@ ENEA AZS Politechnika Poznan (W)",
       "league": "EU-2 (W)",
       "pts": 0
      },
      {
       "date": "2026-10-22",
       "match_id": "883489",
-      "opp": "vs BCF Elfic Fribourg",
+      "opp": "vs BCF Elfic Fribourg (W)",
       "league": "EU-2 (W)",
       "pts": 3
      },
      {
       "date": "2026-10-29",
       "match_id": "883492",
-      "opp": "vs BC Castelnuovo Scrivia",
+      "opp": "vs BC Castelnuovo Scrivia (W)",
       "league": "EU-2 (W)",
       "pts": 0
      },
      {
       "date": "2026-11-04",
       "match_id": "883494",
-      "opp": "vs ENEA AZS Politechnika Poznan",
+      "opp": "vs ENEA AZS Politechnika Poznan (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-11-25",
       "match_id": "883495",
-      "opp": "@ BCF Elfic Fribourg",
+      "opp": "@ BCF Elfic Fribourg (W)",
       "league": "EU-2 (W)",
       "pts": 12
      },
      {
       "date": "2026-12-02",
       "match_id": "883498",
-      "opp": "@ BC Castelnuovo Scrivia",
+      "opp": "@ BC Castelnuovo Scrivia (W)",
       "league": "EU-2 (W)",
       "pts": 6
      }
@@ -2633,7 +2703,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -2728,57 +2798,64 @@
      },
      {
       "date": null,
+      "match_id": "876581",
+      "opp": "@ Basket Landes",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
       "match_id": "866378",
-      "opp": "vs KP Brno",
+      "opp": "vs KP Brno (W)",
       "league": "EU-1 WQR",
       "pts": 15
      },
      {
       "date": null,
       "match_id": "866382",
-      "opp": "@ Umana Reyer Venezia",
+      "opp": "@ Umana Reyer Venezia (W)",
       "league": "EU-1 WQR",
       "pts": 16
      },
      {
       "date": "2026-10-14",
       "match_id": "883357",
-      "opp": "vs CS Rapid Bucuresti",
+      "opp": "vs CS Rapid Bucuresti (W)",
       "league": "EU-1 (W)",
       "pts": 12
      },
      {
       "date": "2026-10-21",
       "match_id": "883367",
-      "opp": "@ Valencia",
+      "opp": "@ Valencia (W)",
       "league": "EU-1 (W)",
       "pts": 16
      },
      {
       "date": "2026-10-28",
       "match_id": "883371",
-      "opp": "@ Fenerbahce Opet",
+      "opp": "@ Fenerbahce Opet (W)",
       "league": "EU-1 (W)",
       "pts": 6
      },
      {
       "date": "2026-11-03",
       "match_id": "883381",
-      "opp": "@ CS Rapid Bucuresti",
+      "opp": "@ CS Rapid Bucuresti (W)",
       "league": "EU-1 (W)",
       "pts": 13
      },
      {
       "date": "2026-11-25",
       "match_id": "883389",
-      "opp": "vs Valencia",
+      "opp": "vs Valencia (W)",
       "league": "EU-1 (W)",
       "pts": 13
      },
      {
       "date": "2026-12-02",
       "match_id": "883397",
-      "opp": "vs Fenerbahce Opet",
+      "opp": "vs Fenerbahce Opet (W)",
       "league": "EU-1 (W)",
       "pts": 8
      },
@@ -3640,7 +3717,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -3734,44 +3811,51 @@
       "pts": 22
      },
      {
+      "date": null,
+      "match_id": "876581",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883360",
-      "opp": "@ Casademont Zaragoza",
+      "opp": "@ Casademont Zaragoza (W)",
       "league": "EU-1 (W)",
       "pts": 11
      },
      {
       "date": "2026-10-21",
       "match_id": "883366",
-      "opp": "vs Kibirkstis Vilnius",
+      "opp": "vs Kibirkstis Vilnius (W)",
       "league": "EU-1 (W)",
       "pts": 7
      },
      {
       "date": "2026-10-28",
       "match_id": "883374",
-      "opp": "@ Athinaikos Qualco",
+      "opp": "@ Athinaikos Qualco (W)",
       "league": "EU-1 (W)",
       "pts": 6
      },
      {
       "date": "2026-11-03",
       "match_id": "883383",
-      "opp": "vs Casademont Zaragoza",
+      "opp": "vs Casademont Zaragoza (W)",
       "league": "EU-1 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-25",
       "match_id": "883387",
-      "opp": "@ Kibirkstis Vilnius",
+      "opp": "@ Kibirkstis Vilnius (W)",
       "league": "EU-1 (W)",
       "pts": 4
      },
      {
       "date": "2026-12-02",
       "match_id": "883400",
-      "opp": "vs Athinaikos Qualco",
+      "opp": "vs Athinaikos Qualco (W)",
       "league": "EU-1 (W)",
       "pts": 4
      },
@@ -4076,7 +4160,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4150,6 +4234,20 @@
      },
      {
       "date": null,
+      "match_id": "876578",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 12
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "vs Charnay",
+      "league": "CdF-F",
+      "pts": 10
+     },
+     {
+      "date": null,
       "match_id": "865802",
       "opp": "vs Levhartice Chomutov (W)",
       "league": "EU-2 WQR",
@@ -4165,35 +4263,35 @@
      {
       "date": "2026-10-15",
       "match_id": "883535",
-      "opp": "@ Basket Namur Capitale",
+      "opp": "@ Basket Namur Capitale (W)",
       "league": "EU-2 (W)",
       "pts": 15
      },
      {
       "date": "2026-10-22",
       "match_id": "883538",
-      "opp": "vs MEINS Avenida",
+      "opp": "vs MEINS Avenida (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-10-28",
       "match_id": "883540",
-      "opp": "@ MBK Ruzomberok",
+      "opp": "@ MBK Ruzomberok (W)",
       "league": "EU-2 (W)",
       "pts": 9
      },
      {
       "date": "2026-11-04",
       "match_id": "883541",
-      "opp": "vs Basket Namur Capitale",
+      "opp": "vs Basket Namur Capitale (W)",
       "league": "EU-2 (W)",
       "pts": 12
      },
      {
       "date": "2026-11-25",
       "match_id": "883544",
-      "opp": "@ MEINS Avenida",
+      "opp": "@ MEINS Avenida (W)",
       "league": "EU-2 (W)",
       "pts": 3
      }
@@ -4227,7 +4325,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4308,6 +4406,20 @@
      },
      {
       "date": null,
+      "match_id": "876578",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "vs Charnay",
+      "league": "CdF-F",
+      "pts": 7
+     },
+     {
+      "date": null,
       "match_id": "865802",
       "opp": "vs Levhartice Chomutov (W)",
       "league": "EU-2 WQR",
@@ -4323,42 +4435,42 @@
      {
       "date": "2026-10-15",
       "match_id": "883535",
-      "opp": "@ Basket Namur Capitale",
+      "opp": "@ Basket Namur Capitale (W)",
       "league": "EU-2 (W)",
       "pts": 4
      },
      {
       "date": "2026-10-22",
       "match_id": "883538",
-      "opp": "vs MEINS Avenida",
+      "opp": "vs MEINS Avenida (W)",
       "league": "EU-2 (W)",
       "pts": 17
      },
      {
       "date": "2026-10-28",
       "match_id": "883540",
-      "opp": "@ MBK Ruzomberok",
+      "opp": "@ MBK Ruzomberok (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-11-04",
       "match_id": "883541",
-      "opp": "vs Basket Namur Capitale",
+      "opp": "vs Basket Namur Capitale (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-11-25",
       "match_id": "883544",
-      "opp": "@ MEINS Avenida",
+      "opp": "@ MEINS Avenida (W)",
       "league": "EU-2 (W)",
       "pts": 10
      },
      {
       "date": "2026-12-03",
       "match_id": "883546",
-      "opp": "vs MBK Ruzomberok",
+      "opp": "vs MBK Ruzomberok (W)",
       "league": "EU-2 (W)",
       "pts": 10
      }
@@ -4385,7 +4497,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4465,44 +4577,58 @@
       "pts": 15
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "vs Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "948456",
+      "opp": "@ Voiron",
+      "league": "CdF-F",
+      "pts": 30
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883488",
-      "opp": "@ ENEA AZS Politechnika Poznan",
+      "opp": "@ ENEA AZS Politechnika Poznan (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-10-22",
       "match_id": "883489",
-      "opp": "vs BCF Elfic Fribourg",
+      "opp": "vs BCF Elfic Fribourg (W)",
       "league": "EU-2 (W)",
       "pts": 28
      },
      {
       "date": "2026-10-29",
       "match_id": "883492",
-      "opp": "vs BC Castelnuovo Scrivia",
+      "opp": "vs BC Castelnuovo Scrivia (W)",
       "league": "EU-2 (W)",
       "pts": 23
      },
      {
       "date": "2026-11-04",
       "match_id": "883494",
-      "opp": "vs ENEA AZS Politechnika Poznan",
+      "opp": "vs ENEA AZS Politechnika Poznan (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-11-25",
       "match_id": "883495",
-      "opp": "@ BCF Elfic Fribourg",
+      "opp": "@ BCF Elfic Fribourg (W)",
       "league": "EU-2 (W)",
       "pts": 20
      },
      {
       "date": "2026-12-02",
       "match_id": "883498",
-      "opp": "@ BC Castelnuovo Scrivia",
+      "opp": "@ BC Castelnuovo Scrivia (W)",
       "league": "EU-2 (W)",
       "pts": 22
      }
@@ -4757,7 +4883,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4823,37 +4949,51 @@
       "pts": 15
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "948459",
+      "opp": "@ Trith-Saint-Léger",
+      "league": "CdF-F",
+      "pts": 9
+     },
+     {
       "date": "2026-10-28",
       "match_id": "883419",
-      "opp": "@ Besiktas BOA",
+      "opp": "@ Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 15
      },
      {
       "date": "2026-11-04",
       "match_id": "883422",
-      "opp": "@ DSK Basketball Brandys",
+      "opp": "@ DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 0
      },
      {
       "date": "2026-11-25",
       "match_id": "883418",
-      "opp": "@ Maccabi Bnot Ashdod",
+      "opp": "@ Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 15
      },
      {
       "date": "2026-11-26",
       "match_id": "883424",
-      "opp": "vs Maccabi Bnot Ashdod",
+      "opp": "vs Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 17
      },
      {
       "date": "2026-12-02",
       "match_id": "883425",
-      "opp": "vs Besiktas BOA",
+      "opp": "vs Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 17
      }
@@ -4881,7 +5021,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4968,44 +5108,58 @@
       "pts": 7
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "948459",
+      "opp": "@ Trith-Saint-Léger",
+      "league": "CdF-F",
+      "pts": 3
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883416",
-      "opp": "vs DSK Basketball Brandys",
+      "opp": "vs DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 15
      },
      {
       "date": "2026-10-28",
       "match_id": "883419",
-      "opp": "@ Besiktas BOA",
+      "opp": "@ Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-04",
       "match_id": "883422",
-      "opp": "@ DSK Basketball Brandys",
+      "opp": "@ DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 12
      },
      {
       "date": "2026-11-25",
       "match_id": "883418",
-      "opp": "@ Maccabi Bnot Ashdod",
+      "opp": "@ Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 2
      },
      {
       "date": "2026-11-26",
       "match_id": "883424",
-      "opp": "vs Maccabi Bnot Ashdod",
+      "opp": "vs Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 2
      },
      {
       "date": "2026-12-02",
       "match_id": "883425",
-      "opp": "vs Besiktas BOA",
+      "opp": "vs Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 1
      },
@@ -5044,7 +5198,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -5124,23 +5278,37 @@
       "pts": 11
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
+      "match_id": "948459",
+      "opp": "@ Trith-Saint-Léger",
+      "league": "CdF-F",
+      "pts": 9
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883416",
-      "opp": "vs DSK Basketball Brandys",
+      "opp": "vs DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 16
      },
      {
       "date": "2026-10-28",
       "match_id": "883419",
-      "opp": "@ Besiktas BOA",
+      "opp": "@ Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-11-04",
       "match_id": "883422",
-      "opp": "@ DSK Basketball Brandys",
+      "opp": "@ DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 16
      },
@@ -5177,7 +5345,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -5257,37 +5425,44 @@
       "pts": 15
      },
      {
+      "date": null,
+      "match_id": "876578",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883359",
-      "opp": "@ ZVVZ USK Praha",
+      "opp": "@ ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 4
      },
      {
       "date": "2026-10-28",
       "match_id": "883372",
-      "opp": "@ AZS UMCS Lublin",
+      "opp": "@ AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 14
      },
      {
       "date": "2026-11-03",
       "match_id": "883384",
-      "opp": "vs ZVVZ USK Praha",
+      "opp": "vs ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 4
      },
      {
       "date": "2026-11-25",
       "match_id": "883390",
-      "opp": "@ Emlak Konut SK",
+      "opp": "@ Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 13
      },
      {
       "date": "2026-12-02",
       "match_id": "883402",
-      "opp": "vs AZS UMCS Lublin",
+      "opp": "vs AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 17
      },
@@ -5341,7 +5516,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -5428,37 +5603,44 @@
       "pts": 7
      },
      {
+      "date": null,
+      "match_id": "876578",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
       "date": "2026-10-21",
       "match_id": "883368",
-      "opp": "vs Emlak Konut SK",
+      "opp": "vs Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 6
      },
      {
       "date": "2026-10-28",
       "match_id": "883372",
-      "opp": "@ AZS UMCS Lublin",
+      "opp": "@ AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 5
      },
      {
       "date": "2026-11-03",
       "match_id": "883384",
-      "opp": "vs ZVVZ USK Praha",
+      "opp": "vs ZVVZ USK Praha (W)",
       "league": "EU-1 (W)",
       "pts": 15
      },
      {
       "date": "2026-11-25",
       "match_id": "883390",
-      "opp": "@ Emlak Konut SK",
+      "opp": "@ Emlak Konut SK (W)",
       "league": "EU-1 (W)",
       "pts": 14
      },
      {
       "date": "2026-12-02",
       "match_id": "883402",
-      "opp": "vs AZS UMCS Lublin",
+      "opp": "vs AZS UMCS Lublin (W)",
       "league": "EU-1 (W)",
       "pts": 4
      }
@@ -6071,7 +6253,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -6165,44 +6347,51 @@
       "pts": 10
      },
      {
+      "date": null,
+      "match_id": "876581",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883360",
-      "opp": "@ Casademont Zaragoza",
+      "opp": "@ Casademont Zaragoza (W)",
       "league": "EU-1 (W)",
       "pts": 10
      },
      {
       "date": "2026-10-21",
       "match_id": "883366",
-      "opp": "vs Kibirkstis Vilnius",
+      "opp": "vs Kibirkstis Vilnius (W)",
       "league": "EU-1 (W)",
       "pts": 17
      },
      {
       "date": "2026-10-28",
       "match_id": "883374",
-      "opp": "@ Athinaikos Qualco",
+      "opp": "@ Athinaikos Qualco (W)",
       "league": "EU-1 (W)",
       "pts": 12
      },
      {
       "date": "2026-11-03",
       "match_id": "883383",
-      "opp": "vs Casademont Zaragoza",
+      "opp": "vs Casademont Zaragoza (W)",
       "league": "EU-1 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-25",
       "match_id": "883387",
-      "opp": "@ Kibirkstis Vilnius",
+      "opp": "@ Kibirkstis Vilnius (W)",
       "league": "EU-1 (W)",
       "pts": 7
      },
      {
       "date": "2026-12-02",
       "match_id": "883400",
-      "opp": "vs Athinaikos Qualco",
+      "opp": "vs Athinaikos Qualco (W)",
       "league": "EU-1 (W)",
       "pts": 22
      },
@@ -6246,7 +6435,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -6327,6 +6516,20 @@
      },
      {
       "date": null,
+      "match_id": "876578",
+      "opp": "vs Bourges",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "vs Charnay",
+      "league": "CdF-F",
+      "pts": 18
+     },
+     {
+      "date": null,
       "match_id": "865802",
       "opp": "vs Levhartice Chomutov (W)",
       "league": "EU-2 WQR",
@@ -6342,42 +6545,42 @@
      {
       "date": "2026-10-15",
       "match_id": "883535",
-      "opp": "@ Basket Namur Capitale",
+      "opp": "@ Basket Namur Capitale (W)",
       "league": "EU-2 (W)",
       "pts": 11
      },
      {
       "date": "2026-10-22",
       "match_id": "883538",
-      "opp": "vs MEINS Avenida",
+      "opp": "vs MEINS Avenida (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-10-28",
       "match_id": "883540",
-      "opp": "@ MBK Ruzomberok",
+      "opp": "@ MBK Ruzomberok (W)",
       "league": "EU-2 (W)",
       "pts": 23
      },
      {
       "date": "2026-11-04",
       "match_id": "883541",
-      "opp": "vs Basket Namur Capitale",
+      "opp": "vs Basket Namur Capitale (W)",
       "league": "EU-2 (W)",
       "pts": 16
      },
      {
       "date": "2026-11-25",
       "match_id": "883544",
-      "opp": "@ MEINS Avenida",
+      "opp": "@ MEINS Avenida (W)",
       "league": "EU-2 (W)",
       "pts": 29
      },
      {
       "date": "2026-12-03",
       "match_id": "883546",
-      "opp": "vs MBK Ruzomberok",
+      "opp": "vs MBK Ruzomberok (W)",
       "league": "EU-2 (W)",
       "pts": 18
      }
@@ -6393,54 +6596,54 @@
     "career": null
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": "2026-05-09",
       "match_id": "855486",
-      "opp": "@ Seattle Storm",
+      "opp": "@ Seattle Storm (W)",
       "league": "WNBA",
       "pts": 0
      },
      {
       "date": "2026-05-22",
       "match_id": "855368",
-      "opp": "@ New York Liberty",
+      "opp": "@ New York Liberty (W)",
       "league": "WNBA",
       "pts": 0
      },
      {
       "date": "2026-05-26",
       "match_id": "855474",
-      "opp": "vs Connecticut Sun",
+      "opp": "vs Connecticut Sun (W)",
       "league": "WNBA",
       "pts": 0
      },
      {
       "date": "2026-05-31",
       "match_id": "855531",
-      "opp": "vs Las Vegas Aces",
+      "opp": "vs Las Vegas Aces (W)",
       "league": "WNBA",
       "pts": 0
      },
      {
       "date": "2026-06-03",
       "match_id": "855468",
-      "opp": "vs Portland Fire",
+      "opp": "vs Portland Fire (W)",
       "league": "WNBA",
       "pts": 0
      },
      {
       "date": "2026-09-21",
       "match_id": "855223",
-      "opp": "vs Portland Fire",
+      "opp": "vs Portland Fire (W)",
       "league": "WNBA",
       "pts": 6
      },
      {
       "date": "2026-09-23",
       "match_id": "855401",
-      "opp": "@ Las Vegas Aces",
+      "opp": "@ Las Vegas Aces (W)",
       "league": "WNBA",
       "pts": 3
      },
@@ -6508,37 +6711,51 @@
       "pts": 2
      },
      {
+      "date": null,
+      "match_id": "876582",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "948459",
+      "opp": "@ Trith-Saint-Léger",
+      "league": "CdF-F",
+      "pts": 15
+     },
+     {
       "date": "2026-10-28",
       "match_id": "883419",
-      "opp": "@ Besiktas BOA",
+      "opp": "@ Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 0
      },
      {
       "date": "2026-11-04",
       "match_id": "883422",
-      "opp": "@ DSK Basketball Brandys",
+      "opp": "@ DSK Basketball Brandys (W)",
       "league": "EU-2 (W)",
       "pts": 4
      },
      {
       "date": "2026-11-25",
       "match_id": "883418",
-      "opp": "@ Maccabi Bnot Ashdod",
+      "opp": "@ Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-11-26",
       "match_id": "883424",
-      "opp": "vs Maccabi Bnot Ashdod",
+      "opp": "vs Maccabi Bnot Ashdod (W)",
       "league": "EU-2 (W)",
       "pts": 5
      },
      {
       "date": "2026-12-02",
       "match_id": "883425",
-      "opp": "vs Besiktas BOA",
+      "opp": "vs Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 4
      }

@@ -920,6 +920,16 @@
   "dob": "2007-11-20"
  },
  {
+  "id": "leana-dosso",
+  "name": "Leana Dosso",
+  "clubs": [
+   "Basket Landes"
+  ],
+  "active": true,
+  "club": "Basket Landes",
+  "number": "8"
+ },
+ {
   "id": "leane-tardy",
   "name": "Léane Tardy",
   "clubs": [
