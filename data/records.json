@@ -501,6 +501,13 @@
      },
      {
       "date": null,
+      "match_id": "876580",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
       "match_id": "882437",
       "opp": "@ Feytiat",
       "league": "CdF-F",
@@ -625,6 +632,13 @@
       "opp": "@ Charleville Mezieres",
       "league": "LBWL",
       "pts": 11
+     },
+     {
+      "date": null,
+      "match_id": "876580",
+      "opp": "vs La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 25
      },
      {
       "date": null,
@@ -4172,6 +4186,13 @@
      },
      {
       "date": null,
+      "match_id": "876580",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 5
+     },
+     {
+      "date": null,
       "match_id": "865523",
       "opp": "@ Monaco",
       "league": "CdF-F",
@@ -4294,6 +4315,13 @@
       "opp": "vs Lyon",
       "league": "LBWL",
       "pts": 0
+     },
+     {
+      "date": null,
+      "match_id": "876580",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 8
      },
      {
       "date": null,
@@ -5043,6 +5071,13 @@
       "opp": "vs Lyon",
       "league": "LBWL",
       "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876580",
+      "opp": "@ Toulouse",
+      "league": "LBWL",
+      "pts": 2
      }
     ]
    }
@@ -7111,6 +7146,13 @@
       "date": null,
       "match_id": "876575",
       "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876580",
+      "opp": "vs La Tronche Meylan",
       "league": "LBWL",
       "pts": 16
      },
