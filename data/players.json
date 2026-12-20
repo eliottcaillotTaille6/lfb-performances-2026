@@ -845,7 +845,7 @@
   ],
   "active": true,
   "club": "Lattes Montpellier",
-  "number": "22"
+  "number": "24"
  },
  {
   "id": "laura-evrard",
@@ -1057,6 +1057,16 @@
   "number": "18",
   "photo": "https://images.statsengine.playbyplay.api.geniussports.com/6cd995446cf1be759f2065345ba7d0b4T1.jpg",
   "dob": "2007-12-18"
+ },
+ {
+  "id": "maelie-cochet",
+  "name": "Maélie Cochet",
+  "clubs": [
+   "Lyon"
+  ],
+  "active": true,
+  "club": "Lyon",
+  "number": "19"
  },
  {
   "id": "maelynn-elmira",
@@ -1562,7 +1572,7 @@
   ],
   "active": true,
   "club": "Lyon",
-  "number": "21"
+  "number": "20"
  },
  {
   "id": "rokia-bamba",

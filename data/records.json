@@ -420,7 +420,7 @@
     }
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -505,6 +505,13 @@
       "opp": "@ Feytiat",
       "league": "CdF-F",
       "pts": 23
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "vs Angers",
+      "league": "CdF-F",
+      "pts": 8
      }
     ]
    }
@@ -526,7 +533,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -625,6 +632,13 @@
       "opp": "@ Feytiat",
       "league": "CdF-F",
       "pts": 24
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "vs Angers",
+      "league": "CdF-F",
+      "pts": 7
      }
     ]
    }
@@ -1552,7 +1566,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -1646,30 +1660,44 @@
       "pts": 6
      },
      {
+      "date": null,
+      "match_id": "876579",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "@ Chartres",
+      "league": "CdF-F",
+      "pts": 7
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883403",
-      "opp": "vs HBA Helsinki",
+      "opp": "vs HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 10
      },
      {
       "date": "2026-10-28",
       "match_id": "883407",
-      "opp": "vs Zabiny Brno",
+      "opp": "vs Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 10
      },
      {
       "date": "2026-11-04",
       "match_id": "883409",
-      "opp": "@ HBA Helsinki",
+      "opp": "@ HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-12-03",
       "match_id": "883413",
-      "opp": "@ Zabiny Brno",
+      "opp": "@ Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 20
      }
@@ -1893,26 +1921,26 @@
     "career": null
    },
    "current": {
-    "read": "2026-12-12",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": "2026-06-22",
       "match_id": "855352",
-      "opp": "vs New York Liberty",
+      "opp": "vs New York Liberty (W)",
       "league": "WNBA",
       "pts": 4
      },
      {
       "date": "2026-06-26",
       "match_id": "855252",
-      "opp": "@ Toronto Tempo",
+      "opp": "@ Toronto Tempo (W)",
       "league": "WNBA",
       "pts": 0
      },
      {
       "date": "2026-06-28",
       "match_id": "855349",
-      "opp": "@ Indiana Fever",
+      "opp": "@ Indiana Fever (W)",
       "league": "WNBA",
       "pts": 4
      },
@@ -1973,30 +2001,37 @@
       "pts": 7
      },
      {
+      "date": null,
+      "match_id": "876579",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883403",
-      "opp": "vs HBA Helsinki",
+      "opp": "vs HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-10-22",
       "match_id": "883405",
-      "opp": "@ AEL Limassol WBC",
+      "opp": "@ AEL Limassol WBC (W)",
       "league": "EU-2 (W)",
       "pts": 8
      },
      {
       "date": "2026-10-28",
       "match_id": "883407",
-      "opp": "vs Zabiny Brno",
+      "opp": "vs Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-11-04",
       "match_id": "883409",
-      "opp": "@ HBA Helsinki",
+      "opp": "@ HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 14
      }
@@ -2011,7 +2046,7 @@
     "career": null
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -2105,44 +2140,58 @@
       "pts": 16
      },
      {
+      "date": null,
+      "match_id": "876579",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "@ Chartres",
+      "league": "CdF-F",
+      "pts": 19
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883403",
-      "opp": "vs HBA Helsinki",
+      "opp": "vs HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 6
      },
      {
       "date": "2026-10-22",
       "match_id": "883405",
-      "opp": "@ AEL Limassol WBC",
+      "opp": "@ AEL Limassol WBC (W)",
       "league": "EU-2 (W)",
       "pts": 9
      },
      {
       "date": "2026-10-28",
       "match_id": "883407",
-      "opp": "vs Zabiny Brno",
+      "opp": "vs Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-11-04",
       "match_id": "883409",
-      "opp": "@ HBA Helsinki",
+      "opp": "@ HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 8
      },
      {
       "date": "2026-11-25",
       "match_id": "883411",
-      "opp": "vs AEL Limassol WBC",
+      "opp": "vs AEL Limassol WBC (W)",
       "league": "EU-2 (W)",
       "pts": 20
      },
      {
       "date": "2026-12-03",
       "match_id": "883413",
-      "opp": "@ Zabiny Brno",
+      "opp": "@ Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 17
      }
@@ -2173,7 +2222,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -2253,23 +2302,37 @@
       "pts": 18
      },
      {
+      "date": null,
+      "match_id": "876577",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 4
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "vs Lyon",
+      "league": "CdF-F",
+      "pts": 4
+     },
+     {
       "date": "2026-10-15",
       "match_id": "883512",
-      "opp": "vs Ensino Lugo",
+      "opp": "vs Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-04",
       "match_id": "883518",
-      "opp": "@ Ensino Lugo",
+      "opp": "@ Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 4
      },
      {
       "date": "2026-11-26",
       "match_id": "883520",
-      "opp": "vs Panserraikos",
+      "opp": "vs Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 12
      },
@@ -2320,7 +2383,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -2414,44 +2477,58 @@
       "pts": 20
      },
      {
+      "date": null,
+      "match_id": "876577",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 17
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "vs Lyon",
+      "league": "CdF-F",
+      "pts": 17
+     },
+     {
       "date": "2026-10-15",
       "match_id": "883512",
-      "opp": "vs Ensino Lugo",
+      "opp": "vs Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 12
      },
      {
       "date": "2026-10-21",
       "match_id": "883514",
-      "opp": "@ Panserraikos",
+      "opp": "@ Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 27
      },
      {
       "date": "2026-10-29",
       "match_id": "883515",
-      "opp": "@ Enea Gorzow",
+      "opp": "@ Enea Gorzow (W)",
       "league": "EU-2 (W)",
       "pts": 19
      },
      {
       "date": "2026-11-04",
       "match_id": "883518",
-      "opp": "@ Ensino Lugo",
+      "opp": "@ Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 17
      },
      {
       "date": "2026-11-26",
       "match_id": "883520",
-      "opp": "vs Panserraikos",
+      "opp": "vs Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 22
      },
      {
       "date": "2026-12-03",
       "match_id": "883521",
-      "opp": "vs Enea Gorzow",
+      "opp": "vs Enea Gorzow (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
@@ -2544,7 +2621,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -2631,44 +2708,58 @@
       "pts": 15
      },
      {
+      "date": null,
+      "match_id": "876577",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "vs Lyon",
+      "league": "CdF-F",
+      "pts": 16
+     },
+     {
       "date": "2026-10-15",
       "match_id": "883512",
-      "opp": "vs Ensino Lugo",
+      "opp": "vs Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-10-21",
       "match_id": "883514",
-      "opp": "@ Panserraikos",
+      "opp": "@ Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 18
      },
      {
       "date": "2026-10-29",
       "match_id": "883515",
-      "opp": "@ Enea Gorzow",
+      "opp": "@ Enea Gorzow (W)",
       "league": "EU-2 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-04",
       "match_id": "883518",
-      "opp": "@ Ensino Lugo",
+      "opp": "@ Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-26",
       "match_id": "883520",
-      "opp": "vs Panserraikos",
+      "opp": "vs Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
      {
       "date": "2026-12-03",
       "match_id": "883521",
-      "opp": "vs Enea Gorzow",
+      "opp": "vs Enea Gorzow (W)",
       "league": "EU-2 (W)",
       "pts": 11
      }
@@ -2900,7 +2991,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -2995,10 +3086,24 @@
      },
      {
       "date": null,
+      "match_id": "876579",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
       "match_id": "882436",
       "opp": "@ Monaco",
       "league": "CdF-F",
       "pts": 3
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "@ Lattes Montpellier",
+      "league": "CdF-F",
+      "pts": 12
      }
     ]
    }
@@ -3026,7 +3131,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -3121,10 +3226,24 @@
      },
      {
       "date": null,
+      "match_id": "876579",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
       "match_id": "882436",
       "opp": "@ Monaco",
       "league": "CdF-F",
       "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "@ Lattes Montpellier",
+      "league": "CdF-F",
+      "pts": 8
      },
      {
       "date": null,
@@ -3194,7 +3313,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -3289,10 +3408,24 @@
      },
      {
       "date": null,
+      "match_id": "876579",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 24
+     },
+     {
+      "date": null,
       "match_id": "882436",
       "opp": "@ Monaco",
       "league": "CdF-F",
       "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "@ Lattes Montpellier",
+      "league": "CdF-F",
+      "pts": 23
      }
     ]
    }
@@ -3320,7 +3453,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -3415,10 +3548,24 @@
      },
      {
       "date": null,
+      "match_id": "876579",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
       "match_id": "882436",
       "opp": "@ Monaco",
       "league": "CdF-F",
       "pts": 14
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "@ Lattes Montpellier",
+      "league": "CdF-F",
+      "pts": 12
      },
      {
       "date": null,
@@ -3482,7 +3629,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -3570,10 +3717,24 @@
      },
      {
       "date": null,
+      "match_id": "876577",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 2
+     },
+     {
+      "date": null,
       "match_id": "882433",
       "opp": "@ Reims",
       "league": "CdF-F",
       "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "@ Toulouse",
+      "league": "CdF-F",
+      "pts": 10
      }
     ]
    }
@@ -3594,7 +3755,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -3682,10 +3843,24 @@
      },
      {
       "date": null,
+      "match_id": "876577",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 20
+     },
+     {
+      "date": null,
       "match_id": "882433",
       "opp": "@ Reims",
       "league": "CdF-F",
       "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "@ Toulouse",
+      "league": "CdF-F",
+      "pts": 10
      }
     ]
    }
@@ -3902,7 +4077,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4027,7 +4202,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4656,7 +4831,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -4737,10 +4912,24 @@
      },
      {
       "date": null,
+      "match_id": "876577",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 29
+     },
+     {
+      "date": null,
       "match_id": "882433",
       "opp": "@ Reims",
       "league": "CdF-F",
       "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "@ Toulouse",
+      "league": "CdF-F",
+      "pts": 17
      }
     ]
    }
@@ -4769,7 +4958,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -5670,7 +5859,7 @@
     }
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -5764,37 +5953,51 @@
       "pts": 4
      },
      {
+      "date": null,
+      "match_id": "876579",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 7
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "@ Chartres",
+      "league": "CdF-F",
+      "pts": 4
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883403",
-      "opp": "vs HBA Helsinki",
+      "opp": "vs HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 2
      },
      {
       "date": "2026-10-22",
       "match_id": "883405",
-      "opp": "@ AEL Limassol WBC",
+      "opp": "@ AEL Limassol WBC (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
      {
       "date": "2026-10-28",
       "match_id": "883407",
-      "opp": "vs Zabiny Brno",
+      "opp": "vs Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 11
      },
      {
       "date": "2026-11-04",
       "match_id": "883409",
-      "opp": "@ HBA Helsinki",
+      "opp": "@ HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 5
      },
      {
       "date": "2026-11-25",
       "match_id": "883411",
-      "opp": "vs AEL Limassol WBC",
+      "opp": "vs AEL Limassol WBC (W)",
       "league": "EU-2 (W)",
       "pts": 16
      }
@@ -5810,7 +6013,7 @@
     "career": null
    },
    "current": {
-    "read": "2026-12-13",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -5904,37 +6107,51 @@
       "pts": 12
      },
      {
+      "date": null,
+      "match_id": "876579",
+      "opp": "@ Lyon",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "948460",
+      "opp": "@ Chartres",
+      "league": "CdF-F",
+      "pts": 2
+     },
+     {
       "date": "2026-10-14",
       "match_id": "883403",
-      "opp": "vs HBA Helsinki",
+      "opp": "vs HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 6
      },
      {
       "date": "2026-10-22",
       "match_id": "883405",
-      "opp": "@ AEL Limassol WBC",
+      "opp": "@ AEL Limassol WBC (W)",
       "league": "EU-2 (W)",
       "pts": 18
      },
      {
       "date": "2026-10-28",
       "match_id": "883407",
-      "opp": "vs Zabiny Brno",
+      "opp": "vs Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 10
      },
      {
       "date": "2026-11-04",
       "match_id": "883409",
-      "opp": "@ HBA Helsinki",
+      "opp": "@ HBA Helsinki (W)",
       "league": "EU-2 (W)",
       "pts": 15
      },
      {
       "date": "2026-12-03",
       "match_id": "883413",
-      "opp": "@ Zabiny Brno",
+      "opp": "@ Zabiny Brno (W)",
       "league": "EU-2 (W)",
       "pts": 12
      }
@@ -5968,7 +6185,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -6062,44 +6279,58 @@
       "pts": 5
      },
      {
+      "date": null,
+      "match_id": "876577",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "948457",
+      "opp": "vs Lyon",
+      "league": "CdF-F",
+      "pts": 8
+     },
+     {
       "date": "2026-10-15",
       "match_id": "883512",
-      "opp": "vs Ensino Lugo",
+      "opp": "vs Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 7
      },
      {
       "date": "2026-10-21",
       "match_id": "883514",
-      "opp": "@ Panserraikos",
+      "opp": "@ Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
      {
       "date": "2026-10-29",
       "match_id": "883515",
-      "opp": "@ Enea Gorzow",
+      "opp": "@ Enea Gorzow (W)",
       "league": "EU-2 (W)",
       "pts": 9
      },
      {
       "date": "2026-11-04",
       "match_id": "883518",
-      "opp": "@ Ensino Lugo",
+      "opp": "@ Ensino Lugo (W)",
       "league": "EU-2 (W)",
       "pts": 5
      },
      {
       "date": "2026-11-26",
       "match_id": "883520",
-      "opp": "vs Panserraikos",
+      "opp": "vs Panserraikos (W)",
       "league": "EU-2 (W)",
       "pts": 14
      },
      {
       "date": "2026-12-03",
       "match_id": "883521",
-      "opp": "vs Enea Gorzow",
+      "opp": "vs Enea Gorzow (W)",
       "league": "EU-2 (W)",
       "pts": 13
      }
@@ -6134,7 +6365,7 @@
     }
    },
    "current": {
-    "read": "2026-12-14",
+    "read": "2026-12-20",
     "rows": [
      {
       "date": null,
@@ -6222,10 +6453,24 @@
      },
      {
       "date": null,
+      "match_id": "876577",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 9
+     },
+     {
+      "date": null,
       "match_id": "882433",
       "opp": "@ Reims",
       "league": "CdF-F",
       "pts": 8
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "@ Toulouse",
+      "league": "CdF-F",
+      "pts": 12
      }
     ]
    }
@@ -6758,6 +7003,151 @@
       "opp": "vs Besiktas BOA (W)",
       "league": "EU-2 (W)",
       "pts": 4
+     }
+    ]
+   }
+  },
+  "taya-reimer": {
+   "lfb_id": "251116",
+   "past": {
+    "seasons": [
+     2021,
+     2025
+    ],
+    "lfb": {
+     "pts": 22,
+     "opp": "@ Angers",
+     "league": "LBWL PD",
+     "season": "2025-26"
+    },
+    "career": {
+     "pts": 22,
+     "opp": "@ Angers",
+     "league": "LBWL PD",
+     "season": "2025-26"
+    }
+   },
+   "current": {
+    "read": "2026-12-20",
+    "rows": [
+     {
+      "date": null,
+      "match_id": "876504",
+      "opp": "@ Villeneuve d'Ascq",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876509",
+      "opp": "vs Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 18
+     },
+     {
+      "date": null,
+      "match_id": "876514",
+      "opp": "@ La Tronche Meylan",
+      "league": "LBWL",
+      "pts": 15
+     },
+     {
+      "date": null,
+      "match_id": "876519",
+      "opp": "vs Charnay",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876524",
+      "opp": "@ Bourges",
+      "league": "LBWL",
+      "pts": 10
+     },
+     {
+      "date": null,
+      "match_id": "876529",
+      "opp": "vs Angers",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876538",
+      "opp": "vs Basket Landes",
+      "league": "LBWL",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "876546",
+      "opp": "@ Lattes Montpellier",
+      "league": "LBWL",
+      "pts": 13
+     },
+     {
+      "date": null,
+      "match_id": "876552",
+      "opp": "vs Lyon",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876557",
+      "opp": "@ Landerneau",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "876564",
+      "opp": "@ Chartres",
+      "league": "LBWL",
+      "pts": 6
+     },
+     {
+      "date": null,
+      "match_id": "876575",
+      "opp": "@ Charleville Mezieres",
+      "league": "LBWL",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "882437",
+      "opp": "@ Feytiat",
+      "league": "CdF-F",
+      "pts": 19
+     },
+     {
+      "date": null,
+      "match_id": "948458",
+      "opp": "vs Angers",
+      "league": "CdF-F",
+      "pts": 9
+     },
+     {
+      "date": null,
+      "match_id": "925107",
+      "opp": "@ Turkey (W)",
+      "league": "EUR",
+      "pts": 22
+     },
+     {
+      "date": null,
+      "match_id": "925108",
+      "opp": "vs Poland (W)",
+      "league": "EUR",
+      "pts": 16
+     },
+     {
+      "date": null,
+      "match_id": "925111",
+      "opp": "vs Israel (W)",
+      "league": "EUR",
+      "pts": 15
      }
     ]
    }
