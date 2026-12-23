@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T20:17:17.973Z",
+ "updated": "2026-12-23T22:02:20.235Z",
  "season": "2026-27",
  "games": [
   {
@@ -47543,7 +47543,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=ZOZ1HtXU3yo",
     "kind": "full",
-    "source": "recherche YouTube"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875546/",
@@ -50598,7 +50598,7 @@
    "youtube": {
     "url": "https://www.youtube.com/watch?v=AFsSotBoMjQ",
     "kind": "full",
-    "source": "recherche YouTube"
+    "source": "calendrier LFB"
    },
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875542/",
@@ -51198,33 +51198,6 @@
    "highlights": null
   },
   {
-   "id": "2875413",
-   "date": "2027-01-03",
-   "tipoff_utc": "2027-01-03T14:30:00.000Z",
-   "round": 3,
-   "home": {
-    "logo": "https://www.proballers.com/media/team/2654.svg",
-    "name": "Bourges",
-    "code": "BOU",
-    "score": null
-   },
-   "away": {
-    "logo": "https://www.proballers.com/media/team/13659.svg",
-    "name": "Chartres",
-    "code": "CTS",
-    "score": null
-   },
-   "youtube": null,
-   "links": {
-    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875413/",
-    "lfb": null
-   },
-   "played": false,
-   "lines": {},
-   "validated": false,
-   "highlights": null
-  },
-  {
    "id": "2875548",
    "date": "2027-01-09",
    "tipoff_utc": "2027-01-09T19:00:00.000Z",
@@ -51550,8 +51523,8 @@
   },
   {
    "id": "2875422",
-   "date": "2027-01-20",
-   "tipoff_utc": "2027-01-20T19:00:00.000Z",
+   "date": "2027-01-21",
+   "tipoff_utc": "2027-01-21T18:00:00.000Z",
    "round": 4,
    "home": {
     "logo": "https://www.proballers.com/media/team/13659.svg",
@@ -51892,6 +51865,33 @@
    "youtube": null,
    "links": {
     "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875597/",
+    "lfb": null
+   },
+   "played": false,
+   "lines": {},
+   "validated": false,
+   "highlights": null
+  },
+  {
+   "id": "2875413",
+   "date": "2027-02-19",
+   "tipoff_utc": "2027-02-19T19:00:00.000Z",
+   "round": 3,
+   "home": {
+    "logo": "https://www.proballers.com/media/team/2654.svg",
+    "name": "Bourges",
+    "code": "BOU",
+    "score": null
+   },
+   "away": {
+    "logo": "https://www.proballers.com/media/team/13659.svg",
+    "name": "Chartres",
+    "code": "CTS",
+    "score": null
+   },
+   "youtube": null,
+   "links": {
+    "livestats": "https://fibalivestats.dcd.shared.geniussports.com/u/FFBB/2875413/",
     "lfb": null
    },
    "played": false,
